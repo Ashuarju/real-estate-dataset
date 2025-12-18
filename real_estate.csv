@@ -1,0 +1,1001 @@
+property_id,city,locality,property_type,area_sqft,bedrooms,bathrooms,price,price_per_sqft,status,agent_name,purchase_date,year_built,parking_available
+1,Hyderabad,Sector-16,Villa,1493,6,1,2339221,485.62,Available,Karan Mehta,2019-04-02,2008,Yes
+2,Bangalore,Sector-15,Commercial,567,5,2,4643890,964.66,Sold,Rohit Verma,2018-05-03,2009,No
+3,Kolkata,Sector-22,Independent House,1623,2,3,6857277,5776.98,Available,Suresh Iyer,2018-01-27,1998,No
+4,Hyderabad,Sector-3,Studio,4742,1,4,21757684,21867.02,Under Construction,Neha Patel,2021-11-09,2021,No
+5,Pune,Sector-3,Villa,2720,1,2,7952134,6756.27,Sold,Neha Patel,2024-06-22,2009,No
+6,Chennai,Sector-14,Independent House,934,5,2,13921212,2946.29,Under Construction,Rohit Verma,2019-10-29,2000,No
+7,Bangalore,Sector-44,Independent House,808,2,1,10557945,3598.48,Sold,Neha Patel,2022-04-04,1997,Yes
+8,Bangalore,Sector-42,Studio,3591,6,4,12058837,7933.45,Sold,Rohit Verma,2024-05-12,2002,No
+9,Kolkata,Sector-24,Villa,1483,5,4,15875853,14511.75,Available,Amit Sharma,2024-07-22,1999,Yes
+10,Pune,Sector-25,Studio,4184,5,3,21512166,4406.42,Available,Amit Sharma,2022-09-26,2016,No
+11,Hyderabad,Sector-28,Villa,4066,1,3,5243069,1178.22,Available,Karan Mehta,2021-10-25,2024,Yes
+12,Bangalore,Sector-10,Independent House,1673,5,5,22939587,64801.09,Under Construction,Neha Patel,2021-05-07,2010,Yes
+13,Hyderabad,Sector-16,Apartment,2323,5,1,13679613,13015.81,Under Construction,Suresh Iyer,2019-04-04,2021,Yes
+14,Delhi,Sector-43,Studio,4853,2,3,5719822,1224.28,Under Construction,Suresh Iyer,2023-12-22,2001,Yes
+15,Chennai,Sector-29,Commercial,4048,1,2,14887959,6798.15,Available,Neha Patel,2021-06-30,1995,Yes
+16,Mumbai,Sector-5,Apartment,2225,1,1,8889269,2908.79,Available,Karan Mehta,2024-08-07,2002,No
+17,Delhi,Sector-47,Commercial,4222,2,4,8688594,2358.47,Available,Amit Sharma,2023-06-12,1998,No
+18,Kolkata,Sector-30,Apartment,1156,1,4,15712940,5021.71,Available,Rohit Verma,2021-12-22,2001,Yes
+19,Delhi,Sector-28,Villa,2631,4,2,16552972,17117.86,Sold,Karan Mehta,2024-01-06,1998,Yes
+20,Pune,Sector-49,Villa,1712,4,4,1995191,464.75,Available,Suresh Iyer,2024-01-24,2023,Yes
+21,Mumbai,Sector-25,Independent House,4077,3,4,14216227,2900.09,Under Construction,Suresh Iyer,2019-11-06,1999,Yes
+22,Mumbai,Sector-38,Commercial,849,6,3,8804829,10763.85,Available,Karan Mehta,2021-04-30,2010,Yes
+23,Pune,Sector-12,Apartment,906,6,2,18539896,5069.7,Available,Karan Mehta,2018-08-21,2002,Yes
+24,Chennai,Sector-17,Villa,2923,2,3,15566853,4333.76,Available,Neha Patel,2018-12-02,2009,No
+25,Ahmedabad,Sector-40,Commercial,1169,1,5,1812574,864.78,Under Construction,Neha Patel,2018-10-25,1999,No
+26,Chennai,Sector-19,Villa,3939,5,3,9696824,2070.64,Available,Karan Mehta,2018-10-09,2004,Yes
+27,Pune,Sector-7,Commercial,1623,3,3,10374003,4999.52,Under Construction,Neha Patel,2019-07-05,2001,No
+28,Hyderabad,Sector-4,Apartment,3819,3,1,17892408,47209.52,Sold,Rohit Verma,2023-09-02,2015,No
+29,Kolkata,Sector-36,Apartment,1266,1,2,16325539,3387.74,Available,Neha Patel,2019-10-24,2013,Yes
+30,Mumbai,Sector-20,Independent House,676,3,2,5776362,2412.85,Under Construction,Amit Sharma,2022-10-27,2006,No
+31,Delhi,Sector-12,Studio,553,2,3,9443586,2537.23,Under Construction,Rohit Verma,2019-09-26,2003,Yes
+32,Mumbai,Sector-31,Villa,1984,4,3,14335970,5030.16,Available,Rohit Verma,2019-03-19,1995,Yes
+33,Hyderabad,Sector-5,Independent House,3226,6,5,12514643,3453.27,Under Construction,Karan Mehta,2022-06-21,2005,Yes
+34,Delhi,Sector-38,Independent House,663,1,5,10264927,2625.97,Sold,Neha Patel,2019-04-18,2008,Yes
+35,Bangalore,Sector-17,Apartment,3922,1,5,20847084,4379.64,Under Construction,Rohit Verma,2022-04-27,2006,No
+36,Chennai,Sector-40,Independent House,1370,6,3,23788118,5281.55,Sold,Suresh Iyer,2018-10-14,2005,No
+37,Delhi,Sector-13,Studio,3455,6,2,20102995,7141.38,Sold,Karan Mehta,2021-04-26,2021,Yes
+38,Bangalore,Sector-28,Commercial,2989,4,4,11127226,2801.42,Under Construction,Rohit Verma,2021-05-29,2011,No
+39,Pune,Sector-19,Commercial,3095,1,2,23607362,8162.99,Available,Rohit Verma,2019-11-27,1999,Yes
+40,Ahmedabad,Sector-40,Apartment,4080,4,5,9715552,5002.86,Under Construction,Suresh Iyer,2018-07-09,2010,No
+41,Mumbai,Sector-49,Apartment,3832,2,2,6451672,1404.67,Sold,Amit Sharma,2020-09-26,2012,Yes
+42,Delhi,Sector-30,Commercial,4928,5,3,16816317,4230.52,Under Construction,Karan Mehta,2019-05-13,2008,No
+43,Ahmedabad,Sector-17,Villa,2621,5,4,17427431,7547.61,Sold,Suresh Iyer,2019-10-14,1997,No
+44,Chennai,Sector-21,Commercial,1010,2,2,10617246,4731.39,Sold,Rohit Verma,2020-08-18,2017,Yes
+45,Kolkata,Sector-22,Commercial,4166,4,1,15420656,7544.35,Sold,Suresh Iyer,2018-09-21,2023,Yes
+46,Ahmedabad,Sector-1,Independent House,2796,4,4,14263469,2997.16,Under Construction,Karan Mehta,2024-06-16,2020,Yes
+47,Hyderabad,Sector-28,Studio,587,4,3,8862568,2420.14,Under Construction,Rohit Verma,2023-06-23,2021,No
+48,Mumbai,Sector-26,Commercial,4973,6,1,22379478,21580.98,Under Construction,Suresh Iyer,2019-06-07,1999,No
+49,Hyderabad,Sector-25,Independent House,2083,4,3,3187272,1023.53,Sold,Neha Patel,2020-01-15,2019,No
+50,Ahmedabad,Sector-2,Commercial,776,3,2,4248317,4658.24,Under Construction,Amit Sharma,2020-10-30,2019,Yes
+51,Mumbai,Sector-40,Villa,2304,2,4,8189434,6363.2,Under Construction,Rohit Verma,2020-10-09,2009,No
+52,Pune,Sector-50,Villa,2898,1,5,7130069,12732.27,Sold,Karan Mehta,2022-02-19,2016,No
+53,Pune,Sector-38,Villa,1184,6,3,8154843,6081.17,Under Construction,Amit Sharma,2022-06-13,2006,No
+54,Chennai,Sector-1,Studio,4365,1,4,3813804,1149.78,Under Construction,Suresh Iyer,2022-02-26,2017,Yes
+55,Hyderabad,Sector-40,Commercial,4310,4,4,7410175,2908.23,Sold,Rohit Verma,2022-11-19,2021,Yes
+56,Bangalore,Sector-49,Studio,3454,3,1,16626405,3779.59,Sold,Rohit Verma,2021-02-16,2010,Yes
+57,Chennai,Sector-18,Commercial,2613,5,1,10168868,2219.31,Available,Amit Sharma,2021-12-24,2002,No
+58,Bangalore,Sector-45,Studio,4370,4,1,20128622,18101.28,Sold,Rohit Verma,2023-06-25,2007,Yes
+59,Chennai,Sector-31,Commercial,4699,3,4,23778801,4894.77,Sold,Neha Patel,2021-06-08,2017,No
+60,Hyderabad,Sector-15,Apartment,1927,3,1,11788560,2487.56,Under Construction,Rohit Verma,2021-01-14,2001,Yes
+61,Hyderabad,Sector-7,Villa,2776,2,3,10777787,5925.12,Sold,Amit Sharma,2023-06-07,2017,Yes
+62,Mumbai,Sector-36,Independent House,1384,6,4,3027253,2543.91,Available,Karan Mehta,2021-01-28,2004,No
+63,Chennai,Sector-12,Apartment,2418,4,1,16279680,18395.12,Sold,Suresh Iyer,2023-05-15,1997,Yes
+64,Hyderabad,Sector-6,Villa,1320,5,4,6506240,2960.07,Under Construction,Suresh Iyer,2019-09-14,2009,No
+65,Kolkata,Sector-20,Commercial,843,5,1,21247626,10354.59,Under Construction,Rohit Verma,2021-05-02,2003,Yes
+66,Delhi,Sector-36,Apartment,1632,1,4,9548539,2363.5,Under Construction,Karan Mehta,2019-10-06,2010,No
+67,Hyderabad,Sector-46,Independent House,4069,1,2,9267053,3681.79,Under Construction,Karan Mehta,2018-05-14,2016,Yes
+68,Bangalore,Sector-42,Villa,2526,2,1,5351253,6385.74,Available,Neha Patel,2022-10-08,2014,No
+69,Ahmedabad,Sector-45,Independent House,3647,3,5,5672616,1188.48,Sold,Suresh Iyer,2022-12-04,1997,Yes
+70,Hyderabad,Sector-2,Apartment,2225,6,5,12315317,23728.93,Under Construction,Neha Patel,2022-11-05,2013,Yes
+71,Ahmedabad,Sector-18,Villa,3920,6,4,17287387,15758.78,Sold,Neha Patel,2019-12-19,2008,No
+72,Pune,Sector-11,Independent House,3722,6,4,23985949,8847.64,Under Construction,Suresh Iyer,2021-08-08,2021,Yes
+73,Chennai,Sector-17,Independent House,1299,4,5,4454796,12408.9,Under Construction,Karan Mehta,2023-02-06,2009,No
+74,Chennai,Sector-40,Studio,3971,1,2,7794225,3072.22,Under Construction,Rohit Verma,2018-08-11,2024,No
+75,Ahmedabad,Sector-8,Apartment,2310,6,2,24929383,8611.19,Under Construction,Amit Sharma,2022-11-30,2012,No
+76,Pune,Sector-30,Apartment,1611,4,3,9039702,2000.82,Under Construction,Neha Patel,2019-01-17,2008,No
+77,Ahmedabad,Sector-36,Villa,3492,2,5,9678252,2144.53,Under Construction,Rohit Verma,2023-04-19,2022,Yes
+78,Chennai,Sector-33,Independent House,371,3,3,15423157,3536.61,Available,Suresh Iyer,2021-02-05,2012,No
+79,Kolkata,Sector-30,Independent House,1895,6,2,12654833,3629.15,Available,Suresh Iyer,2021-11-14,1996,No
+80,Kolkata,Sector-43,Villa,4407,1,2,14291994,3201.61,Under Construction,Neha Patel,2023-04-22,2022,Yes
+81,Ahmedabad,Sector-1,Villa,3708,6,2,4845769,5037.18,Sold,Neha Patel,2022-12-09,2005,No
+82,Kolkata,Sector-21,Studio,4782,1,5,12524831,13763.55,Available,Neha Patel,2018-11-25,2002,Yes
+83,Pune,Sector-29,Villa,2803,1,1,4803203,1597.34,Available,Neha Patel,2022-11-13,2006,No
+84,Bangalore,Sector-34,Studio,4986,6,2,6384511,3665.05,Available,Amit Sharma,2022-10-31,2014,No
+85,Delhi,Sector-15,Studio,2430,4,3,18198941,42720.52,Sold,Neha Patel,2020-09-13,2016,Yes
+86,Chennai,Sector-38,Independent House,3825,6,3,16321991,3988.76,Sold,Rohit Verma,2018-10-30,2007,No
+87,Kolkata,Sector-37,Independent House,2773,6,3,9459302,17881.48,Under Construction,Suresh Iyer,2019-03-13,2003,Yes
+88,Mumbai,Sector-39,Studio,2694,2,5,24511612,7574.66,Available,Rohit Verma,2024-05-07,2014,No
+89,Pune,Sector-41,Apartment,2880,4,1,22580508,6764.68,Under Construction,Rohit Verma,2019-07-15,1997,No
+90,Delhi,Sector-13,Villa,4768,3,5,15441970,3462.33,Sold,Rohit Verma,2021-08-31,2003,No
+91,Pune,Sector-30,Apartment,1503,2,4,12865397,2617.58,Sold,Amit Sharma,2021-04-23,2020,No
+92,Pune,Sector-30,Independent House,2497,5,4,10373757,3057.4,Available,Rohit Verma,2018-02-27,2010,Yes
+93,Bangalore,Sector-42,Apartment,4153,6,3,12506064,3385.51,Available,Rohit Verma,2024-04-18,1996,Yes
+94,Pune,Sector-7,Villa,4753,2,4,18029739,4434.27,Sold,Karan Mehta,2021-05-31,2008,Yes
+95,Pune,Sector-32,Commercial,3693,3,1,23475532,6935.16,Available,Suresh Iyer,2022-08-27,2009,Yes
+96,Chennai,Sector-35,Independent House,846,4,3,4833787,2538.75,Available,Suresh Iyer,2022-01-25,1997,Yes
+97,Mumbai,Sector-22,Villa,1381,5,2,2216637,2430.52,Under Construction,Rohit Verma,2024-09-11,2013,Yes
+98,Delhi,Sector-39,Apartment,2621,2,2,12524629,2622.96,Sold,Rohit Verma,2020-08-12,1998,Yes
+99,Chennai,Sector-16,Commercial,3002,1,2,1998629,792.16,Available,Rohit Verma,2019-06-24,2018,No
+100,Pune,Sector-31,Studio,3315,5,5,5313437,4274.69,Sold,Karan Mehta,2023-11-25,2002,Yes
+101,Ahmedabad,Sector-42,Apartment,848,4,4,11621034,3024.74,Under Construction,Amit Sharma,2023-11-06,2010,No
+102,Chennai,Sector-39,Villa,888,2,3,4210878,869.66,Under Construction,Neha Patel,2018-10-29,2007,No
+103,Kolkata,Sector-7,Apartment,4866,6,2,18463479,4767.23,Sold,Rohit Verma,2023-02-02,2008,No
+104,Kolkata,Sector-47,Apartment,2910,4,3,14879164,6103.02,Sold,Rohit Verma,2023-02-01,2016,No
+105,Pune,Sector-6,Studio,1141,6,3,4560995,3223.32,Under Construction,Amit Sharma,2018-10-02,2013,No
+106,Chennai,Sector-43,Studio,771,3,5,15284450,5254.19,Sold,Amit Sharma,2019-05-16,2013,Yes
+107,Ahmedabad,Sector-15,Apartment,3218,5,3,23536413,18231.15,Sold,Karan Mehta,2019-09-26,2002,No
+108,Mumbai,Sector-39,Independent House,587,2,3,22361589,7761.75,Sold,Neha Patel,2024-04-16,1995,Yes
+109,Kolkata,Sector-5,Villa,601,1,5,20502582,9707.66,Sold,Suresh Iyer,2019-08-10,2009,No
+110,Hyderabad,Sector-47,Independent House,4999,5,1,13916921,17842.21,Available,Rohit Verma,2019-10-07,2019,Yes
+111,Ahmedabad,Sector-43,Studio,4328,5,4,10630256,2840.8,Sold,Rohit Verma,2018-12-01,2019,Yes
+112,Pune,Sector-19,Commercial,4336,5,3,15925507,22057.49,Available,Suresh Iyer,2021-11-14,2014,Yes
+113,Hyderabad,Sector-14,Villa,2443,3,3,8359301,6275.75,Available,Suresh Iyer,2018-02-01,2018,No
+114,Kolkata,Sector-35,Villa,4448,5,3,5834752,6207.18,Sold,Amit Sharma,2019-12-21,2008,Yes
+115,Chennai,Sector-37,Studio,3663,6,4,4112635,1511.44,Available,Suresh Iyer,2023-02-27,1995,No
+116,Ahmedabad,Sector-45,Independent House,1071,4,1,22240842,9492.46,Sold,Karan Mehta,2019-12-05,2007,Yes
+117,Chennai,Sector-15,Independent House,1727,1,5,11911086,9276.55,Under Construction,Karan Mehta,2022-06-10,2001,No
+118,Delhi,Sector-16,Apartment,1549,3,2,23157472,13075.93,Under Construction,Rohit Verma,2021-12-09,2019,Yes
+119,Ahmedabad,Sector-30,Commercial,4027,6,5,22570464,7531.02,Under Construction,Neha Patel,2019-12-27,1999,No
+120,Ahmedabad,Sector-41,Independent House,2600,5,1,17234380,5330.77,Under Construction,Amit Sharma,2018-10-07,2004,No
+121,Mumbai,Sector-24,Independent House,978,6,1,2761889,613.34,Sold,Suresh Iyer,2023-01-26,2013,Yes
+122,Bangalore,Sector-21,Commercial,4246,5,2,20681615,24160.77,Sold,Amit Sharma,2023-01-17,2020,No
+123,Delhi,Sector-3,Villa,3936,4,5,18429855,3978.81,Under Construction,Rohit Verma,2018-12-12,2006,No
+124,Kolkata,Sector-50,Independent House,778,6,3,14499542,16309.95,Sold,Amit Sharma,2021-03-04,2012,No
+125,Delhi,Sector-22,Apartment,1508,3,3,9955575,2796.51,Available,Karan Mehta,2021-03-09,2017,Yes
+126,Kolkata,Sector-42,Independent House,1396,6,5,20254312,18165.3,Under Construction,Suresh Iyer,2021-06-22,2011,No
+127,Hyderabad,Sector-12,Villa,3149,4,2,13666758,6198.08,Available,Rohit Verma,2018-03-16,1997,No
+128,Mumbai,Sector-43,Independent House,1423,5,4,18535239,11491.16,Available,Rohit Verma,2019-02-19,2021,Yes
+129,Kolkata,Sector-24,Villa,3988,5,3,2966074,736.55,Available,Karan Mehta,2022-11-28,2002,No
+130,Chennai,Sector-44,Commercial,3959,4,3,8010102,2303.08,Under Construction,Karan Mehta,2023-04-06,2008,Yes
+131,Delhi,Sector-17,Apartment,4286,3,5,21789138,18310.2,Under Construction,Karan Mehta,2020-03-28,2022,Yes
+132,Delhi,Sector-18,Studio,4555,2,4,4314382,3918.6,Available,Suresh Iyer,2021-03-13,2023,No
+133,Mumbai,Sector-26,Commercial,3413,2,4,15421630,15148.95,Sold,Rohit Verma,2018-04-20,1995,No
+134,Chennai,Sector-10,Villa,663,3,4,23309061,15685.77,Under Construction,Suresh Iyer,2019-02-10,2009,Yes
+135,Hyderabad,Sector-14,Villa,4845,6,5,2137664,457.45,Sold,Amit Sharma,2018-11-21,2019,No
+136,Pune,Sector-4,Villa,3789,6,5,11604957,2834.63,Available,Amit Sharma,2020-08-31,2021,No
+137,Mumbai,Sector-41,Commercial,2331,6,2,19486980,7122.43,Sold,Amit Sharma,2024-09-10,2014,No
+138,Kolkata,Sector-12,Apartment,4638,3,1,20648296,4431.92,Under Construction,Karan Mehta,2020-09-12,2020,Yes
+139,Mumbai,Sector-41,Studio,3408,3,1,17275115,5274.84,Available,Neha Patel,2022-05-19,2002,Yes
+140,Delhi,Sector-3,Independent House,4822,3,2,12657473,3045.59,Under Construction,Suresh Iyer,2024-07-11,2015,Yes
+141,Ahmedabad,Sector-3,Independent House,2001,1,2,3617302,5219.77,Sold,Neha Patel,2019-07-07,2011,No
+142,Hyderabad,Sector-3,Villa,2693,3,1,17384660,5664.6,Sold,Amit Sharma,2024-02-03,2020,No
+143,Ahmedabad,Sector-25,Independent House,1880,4,4,14922503,4442.54,Under Construction,Neha Patel,2022-11-25,2020,Yes
+144,Kolkata,Sector-39,Villa,4818,3,3,4148350,3486.01,Available,Neha Patel,2022-10-05,2016,No
+145,Kolkata,Sector-11,Studio,3229,4,1,16462450,5084.14,Under Construction,Suresh Iyer,2021-06-09,2003,Yes
+146,Kolkata,Sector-24,Commercial,1660,1,2,24021194,6098.3,Available,Rohit Verma,2018-11-04,1997,Yes
+147,Kolkata,Sector-37,Apartment,1606,6,4,13651757,4029.44,Sold,Suresh Iyer,2022-02-09,2019,Yes
+148,Chennai,Sector-26,Independent House,2633,2,1,6120281,10890.18,Under Construction,Rohit Verma,2024-06-08,2010,No
+149,Hyderabad,Sector-50,Independent House,4005,2,5,5451403,2027.3,Under Construction,Suresh Iyer,2024-04-19,2001,Yes
+150,Ahmedabad,Sector-12,Studio,1069,6,3,3984774,1246.8,Under Construction,Amit Sharma,2019-07-10,2012,No
+151,Delhi,Sector-24,Commercial,2186,1,2,6784999,4562.88,Available,Suresh Iyer,2021-05-13,1995,No
+152,Chennai,Sector-30,Commercial,1413,5,1,20702443,23313.56,Sold,Suresh Iyer,2024-03-19,2017,No
+153,Kolkata,Sector-37,Apartment,1376,3,1,15283996,3786.92,Sold,Karan Mehta,2023-11-24,2006,Yes
+154,Delhi,Sector-50,Villa,3894,5,1,22967921,16801.7,Under Construction,Rohit Verma,2024-03-08,2004,Yes
+155,Bangalore,Sector-23,Commercial,2676,1,3,12326698,6295.56,Under Construction,Karan Mehta,2019-10-26,2003,Yes
+156,Pune,Sector-33,Villa,1613,2,5,22116791,7100.09,Under Construction,Amit Sharma,2021-05-25,2021,Yes
+157,Hyderabad,Sector-42,Villa,3762,5,1,3025444,683.1,Under Construction,Karan Mehta,2018-11-29,2004,No
+158,Kolkata,Sector-20,Studio,947,6,1,9716739,5910.43,Sold,Suresh Iyer,2023-06-02,2010,No
+159,Delhi,Sector-21,Independent House,3179,4,2,12914968,3815.35,Under Construction,Karan Mehta,2020-04-15,1998,No
+160,Pune,Sector-18,Studio,2380,2,1,17152222,22450.55,Sold,Suresh Iyer,2020-09-17,2022,No
+161,Chennai,Sector-37,Independent House,1905,2,4,6858631,1502.11,Sold,Suresh Iyer,2020-10-13,2023,No
+162,Pune,Sector-26,Commercial,4095,2,2,2277667,702.98,Available,Amit Sharma,2023-07-31,2004,No
+163,Ahmedabad,Sector-19,Commercial,416,1,4,23453323,16208.24,Sold,Neha Patel,2024-09-13,2019,No
+164,Kolkata,Sector-4,Commercial,4952,2,3,3018082,618.21,Sold,Amit Sharma,2022-02-07,2007,No
+165,Pune,Sector-9,Apartment,3576,3,3,10885868,2213.02,Sold,Rohit Verma,2024-03-02,2001,No
+166,Mumbai,Sector-3,Villa,3078,4,5,2850730,696.49,Available,Karan Mehta,2023-08-11,2023,Yes
+167,Chennai,Sector-11,Studio,2801,5,3,22071152,4899.26,Under Construction,Karan Mehta,2021-09-05,2010,No
+168,Chennai,Sector-22,Apartment,3762,5,3,2058243,3623.67,Under Construction,Suresh Iyer,2023-04-30,2003,Yes
+169,Ahmedabad,Sector-11,Commercial,3464,2,2,21079792,34670.71,Under Construction,Amit Sharma,2018-07-30,2001,Yes
+170,Kolkata,Sector-10,Studio,2020,4,5,12025773,2854.44,Under Construction,Amit Sharma,2022-12-12,2017,Yes
+171,Chennai,Sector-43,Studio,4654,4,3,8457233,4783.5,Sold,Karan Mehta,2023-10-26,2005,No
+172,Ahmedabad,Sector-13,Villa,2635,5,3,21970773,10023.16,Sold,Neha Patel,2020-12-18,2017,Yes
+173,Ahmedabad,Sector-23,Commercial,2590,3,1,12138122,2529.3,Sold,Suresh Iyer,2023-06-26,2021,No
+174,Mumbai,Sector-19,Apartment,3187,4,3,11245973,2631.25,Available,Rohit Verma,2019-08-23,2021,No
+175,Hyderabad,Sector-9,Apartment,2310,2,1,24859632,5289.28,Available,Rohit Verma,2024-04-21,1996,Yes
+176,Ahmedabad,Sector-7,Villa,392,5,2,12582814,3416.46,Under Construction,Suresh Iyer,2022-08-20,2010,Yes
+177,Hyderabad,Sector-42,Apartment,1082,6,5,12276599,5451.42,Under Construction,Amit Sharma,2021-03-22,2024,Yes
+178,Mumbai,Sector-26,Studio,1876,6,3,7398490,11278.19,Available,Neha Patel,2022-09-08,2013,Yes
+179,Ahmedabad,Sector-42,Commercial,4645,4,2,11048304,2466.14,Sold,Neha Patel,2021-10-04,2001,Yes
+180,Ahmedabad,Sector-42,Independent House,1875,1,3,6952402,2513.52,Under Construction,Rohit Verma,2021-09-16,2000,No
+181,Chennai,Sector-6,Studio,1131,2,2,18789949,4409.75,Sold,Rohit Verma,2022-10-18,1995,No
+182,Ahmedabad,Sector-49,Independent House,3050,3,5,9402781,21225.24,Sold,Neha Patel,2022-04-21,2017,Yes
+183,Pune,Sector-30,Independent House,1658,4,5,23907183,8252.39,Under Construction,Amit Sharma,2018-09-12,2015,No
+184,Bangalore,Sector-15,Villa,4267,2,4,22123407,6487.8,Sold,Karan Mehta,2022-02-14,2024,No
+185,Bangalore,Sector-49,Villa,1020,5,4,23783311,5086.25,Under Construction,Neha Patel,2024-01-11,1997,Yes
+186,Bangalore,Sector-37,Commercial,1577,2,3,19876059,4309.64,Sold,Amit Sharma,2018-09-10,2016,Yes
+187,Pune,Sector-33,Studio,805,4,2,17902344,3931.13,Sold,Suresh Iyer,2024-07-16,2013,Yes
+188,Hyderabad,Sector-47,Apartment,3593,3,1,17014841,7969.48,Under Construction,Amit Sharma,2024-04-07,1996,No
+189,Mumbai,Sector-5,Studio,609,3,4,3639427,1995.3,Available,Suresh Iyer,2021-11-12,2006,No
+190,Kolkata,Sector-6,Commercial,1439,6,3,14166675,10724.21,Available,Karan Mehta,2023-01-12,2007,Yes
+191,Mumbai,Sector-20,Studio,4810,4,5,1616544,467.61,Available,Rohit Verma,2020-07-01,2009,No
+192,Bangalore,Sector-47,Apartment,613,6,4,10749270,22488.01,Available,Rohit Verma,2019-09-28,1997,Yes
+193,Ahmedabad,Sector-39,Apartment,2354,6,1,2626632,720.61,Sold,Rohit Verma,2024-08-29,2012,Yes
+194,Hyderabad,Sector-15,Commercial,2962,5,5,6202169,2084.06,Available,Neha Patel,2018-08-20,2023,Yes
+195,Kolkata,Sector-20,Independent House,849,5,5,8916963,4998.3,Under Construction,Suresh Iyer,2023-11-06,2012,No
+196,Kolkata,Sector-34,Independent House,3760,4,2,13056643,4653.12,Sold,Rohit Verma,2018-07-12,2019,No
+197,Hyderabad,Sector-46,Villa,4143,1,5,9061308,2429.31,Sold,Karan Mehta,2020-09-14,2011,Yes
+198,Hyderabad,Sector-14,Independent House,997,4,3,9648979,8716.33,Under Construction,Rohit Verma,2022-05-10,1996,No
+199,Mumbai,Sector-5,Villa,4928,2,4,24104678,11695.62,Sold,Neha Patel,2022-03-25,2024,Yes
+200,Pune,Sector-48,Studio,2337,6,5,7876137,3889.45,Sold,Rohit Verma,2020-05-17,2012,No
+201,Ahmedabad,Sector-35,Independent House,2876,3,3,14272888,3136.9,Sold,Suresh Iyer,2021-03-05,1998,No
+202,Chennai,Sector-21,Studio,724,5,2,8315827,5382.41,Available,Neha Patel,2021-08-04,2012,No
+203,Bangalore,Sector-22,Villa,3461,5,2,6614078,1489.66,Under Construction,Neha Patel,2021-04-24,2003,No
+204,Delhi,Sector-47,Independent House,1736,2,5,16962855,3899.51,Available,Karan Mehta,2023-07-03,2015,Yes
+205,Pune,Sector-43,Apartment,402,4,2,2634936,1173.69,Available,Rohit Verma,2023-11-17,1995,Yes
+206,Chennai,Sector-4,Commercial,4308,6,4,16801145,35148.84,Available,Karan Mehta,2023-09-03,2012,No
+207,Hyderabad,Sector-35,Independent House,490,5,4,2061236,1133.79,Available,Amit Sharma,2018-02-18,2011,Yes
+208,Hyderabad,Sector-23,Independent House,3601,1,3,7940171,2160.0,Sold,Karan Mehta,2020-09-14,2002,Yes
+209,Pune,Sector-42,Apartment,1115,4,4,24452628,7110.39,Under Construction,Suresh Iyer,2021-05-13,1996,Yes
+210,Ahmedabad,Sector-28,Independent House,4985,1,5,4274485,6123.9,Available,Rohit Verma,2019-12-03,2023,No
+211,Pune,Sector-44,Independent House,4798,5,1,3062360,1683.54,Sold,Amit Sharma,2021-01-15,2001,Yes
+212,Hyderabad,Sector-11,Commercial,2319,5,4,4081593,854.25,Sold,Suresh Iyer,2022-06-20,2019,Yes
+213,Chennai,Sector-4,Apartment,3930,2,1,18303819,5829.24,Under Construction,Karan Mehta,2018-11-18,2014,No
+214,Hyderabad,Sector-29,Studio,2218,3,5,2494072,728.2,Sold,Rohit Verma,2021-08-29,2016,No
+215,Hyderabad,Sector-16,Apartment,1022,3,2,22257304,6429.03,Under Construction,Rohit Verma,2018-12-18,2018,No
+216,Pune,Sector-6,Apartment,2875,4,3,13603091,5315.78,Available,Rohit Verma,2021-07-21,1997,Yes
+217,Kolkata,Sector-7,Apartment,1084,3,5,16560694,14892.71,Under Construction,Karan Mehta,2022-11-01,2020,No
+218,Hyderabad,Sector-27,Studio,1043,6,5,1914082,818.68,Under Construction,Karan Mehta,2022-04-27,2000,No
+219,Hyderabad,Sector-20,Independent House,4389,2,1,6158699,3582.72,Sold,Neha Patel,2019-11-26,2008,No
+220,Chennai,Sector-17,Villa,4411,5,5,4081052,2091.77,Sold,Amit Sharma,2023-06-07,1999,No
+221,Chennai,Sector-40,Studio,3049,4,3,14777219,3811.51,Under Construction,Karan Mehta,2018-01-28,1999,No
+222,Bangalore,Sector-31,Independent House,1805,4,3,21740411,7943.15,Under Construction,Suresh Iyer,2021-08-06,2013,Yes
+223,Hyderabad,Sector-26,Independent House,1282,5,2,14118322,2929.72,Available,Karan Mehta,2021-08-27,1995,No
+224,Hyderabad,Sector-45,Apartment,3701,6,4,16212106,10880.61,Under Construction,Neha Patel,2020-05-08,2002,No
+225,Kolkata,Sector-5,Studio,4275,5,4,15697818,3320.88,Under Construction,Suresh Iyer,2019-09-24,2012,Yes
+226,Pune,Sector-7,Villa,3258,2,5,19515575,27409.52,Under Construction,Suresh Iyer,2022-01-12,2019,No
+227,Mumbai,Sector-7,Independent House,2168,5,5,5054909,1027.21,Under Construction,Karan Mehta,2022-10-30,2002,No
+228,Ahmedabad,Sector-50,Commercial,4449,2,3,14624284,26541.35,Sold,Amit Sharma,2022-03-13,2004,No
+229,Delhi,Sector-23,Independent House,3160,4,2,5394640,1168.18,Sold,Neha Patel,2018-12-18,2010,Yes
+230,Ahmedabad,Sector-21,Apartment,2809,1,1,24879495,46503.73,Sold,Amit Sharma,2022-11-30,2016,Yes
+231,Delhi,Sector-36,Villa,3061,5,4,18813882,4549.91,Available,Suresh Iyer,2020-09-26,2015,Yes
+232,Kolkata,Sector-26,Apartment,1966,4,5,22990904,5943.87,Sold,Amit Sharma,2020-02-03,2017,Yes
+233,Pune,Sector-37,Apartment,4748,2,3,10839702,3589.31,Available,Suresh Iyer,2020-04-22,1998,No
+234,Chennai,Sector-39,Studio,3565,5,1,19207177,6002.24,Sold,Suresh Iyer,2023-06-28,2014,Yes
+235,Pune,Sector-44,Villa,2915,1,2,22118678,7758.22,Available,Rohit Verma,2021-05-03,2006,Yes
+236,Kolkata,Sector-39,Villa,3493,4,2,14534664,3352.09,Under Construction,Karan Mehta,2023-09-24,2017,Yes
+237,Ahmedabad,Sector-19,Villa,1882,3,4,7099077,8997.56,Sold,Amit Sharma,2024-03-22,2010,Yes
+238,Ahmedabad,Sector-27,Studio,3754,6,4,14383028,3304.16,Available,Amit Sharma,2020-03-10,2013,Yes
+239,Mumbai,Sector-18,Villa,4754,3,2,11300911,2759.01,Under Construction,Suresh Iyer,2020-06-22,2012,Yes
+240,Hyderabad,Sector-50,Commercial,3355,5,1,5332139,1344.8,Under Construction,Rohit Verma,2024-06-03,2008,Yes
+241,Mumbai,Sector-29,Independent House,3205,1,4,11489454,8763.89,Available,Rohit Verma,2020-10-10,2020,No
+242,Kolkata,Sector-11,Commercial,1490,2,2,22732259,27191.7,Under Construction,Neha Patel,2024-11-04,2012,No
+243,Delhi,Sector-21,Independent House,2720,5,3,19578072,4289.67,Under Construction,Amit Sharma,2024-09-10,1999,No
+244,Delhi,Sector-45,Villa,2395,2,3,10805433,4545.83,Under Construction,Suresh Iyer,2018-08-31,2010,Yes
+245,Hyderabad,Sector-41,Studio,3423,4,1,22719889,20431.55,Sold,Karan Mehta,2024-06-23,2018,No
+246,Ahmedabad,Sector-21,Commercial,370,6,1,16757054,4082.11,Under Construction,Neha Patel,2022-02-20,2022,Yes
+247,Bangalore,Sector-28,Villa,4402,3,3,14845130,5553.73,Sold,Karan Mehta,2023-12-30,2013,Yes
+248,Chennai,Sector-44,Apartment,726,1,4,17785237,36822.44,Available,Rohit Verma,2024-05-07,2009,No
+249,Bangalore,Sector-45,Villa,2822,2,3,15854562,14232.1,Under Construction,Neha Patel,2018-01-03,2003,Yes
+250,Delhi,Sector-4,Studio,2852,6,2,23797215,6155.51,Under Construction,Amit Sharma,2022-03-04,2017,Yes
+251,Ahmedabad,Sector-5,Villa,2202,5,4,8661226,20331.52,Available,Neha Patel,2018-01-05,2021,Yes
+252,Delhi,Sector-31,Apartment,2225,4,1,24787816,20847.62,Available,Neha Patel,2022-09-26,2006,No
+253,Delhi,Sector-42,Villa,910,5,5,14341987,34229.09,Under Construction,Rohit Verma,2019-07-16,2009,No
+254,Delhi,Sector-27,Commercial,3974,2,1,22574868,19245.41,Available,Amit Sharma,2020-05-22,2013,No
+255,Chennai,Sector-9,Villa,2618,6,1,15907895,6678.38,Under Construction,Karan Mehta,2021-12-10,2014,No
+256,Hyderabad,Sector-14,Commercial,4524,2,4,23592418,8514.04,Under Construction,Amit Sharma,2018-04-20,2020,Yes
+257,Pune,Sector-16,Studio,931,5,1,14448171,4367.65,Sold,Rohit Verma,2023-07-21,2007,No
+258,Delhi,Sector-49,Studio,947,1,5,19832672,21963.09,Available,Neha Patel,2022-02-05,2001,Yes
+259,Hyderabad,Sector-41,Commercial,3753,4,4,14853825,14491.54,Under Construction,Karan Mehta,2018-09-05,2012,Yes
+260,Hyderabad,Sector-6,Commercial,2014,2,5,4305052,1422.69,Sold,Karan Mehta,2021-02-10,2015,Yes
+261,Kolkata,Sector-47,Villa,824,2,1,24943672,6381.09,Available,Suresh Iyer,2021-06-24,2014,Yes
+262,Delhi,Sector-8,Apartment,1474,6,1,23849921,14095.7,Sold,Neha Patel,2021-06-20,2011,No
+263,Delhi,Sector-48,Independent House,1317,1,3,13977867,3614.65,Sold,Karan Mehta,2019-11-15,1997,No
+264,Pune,Sector-32,Studio,4534,3,1,22556507,5078.01,Under Construction,Rohit Verma,2024-06-19,2006,Yes
+265,Pune,Sector-15,Commercial,371,1,1,4952915,2104.94,Available,Suresh Iyer,2020-11-10,2006,No
+266,Mumbai,Sector-36,Studio,2189,3,2,7504932,1996.52,Under Construction,Neha Patel,2019-09-07,2003,Yes
+267,Pune,Sector-33,Apartment,1819,2,5,14009366,19296.65,Sold,Amit Sharma,2024-05-30,2023,No
+268,Chennai,Sector-6,Commercial,4091,1,3,11925287,5983.59,Sold,Karan Mehta,2021-03-02,2020,No
+269,Chennai,Sector-38,Studio,1950,6,5,17066796,7237.83,Available,Amit Sharma,2020-09-20,2024,No
+270,Chennai,Sector-41,Apartment,3094,1,4,9318106,3247.86,Available,Rohit Verma,2018-04-08,2011,Yes
+271,Mumbai,Sector-10,Independent House,1112,1,2,18009749,3909.21,Sold,Neha Patel,2022-09-16,2009,Yes
+272,Delhi,Sector-41,Studio,963,5,5,4707032,5473.29,Sold,Rohit Verma,2024-07-06,2002,No
+273,Kolkata,Sector-45,Independent House,2955,4,3,12069945,5333.6,Available,Rohit Verma,2020-12-05,1999,Yes
+274,Delhi,Sector-29,Studio,2922,4,1,5045285,1064.41,Sold,Rohit Verma,2019-09-29,2009,No
+275,Pune,Sector-6,Villa,2842,6,5,10392190,15282.63,Available,Neha Patel,2023-03-13,1999,Yes
+276,Kolkata,Sector-33,Apartment,2798,3,2,13436746,22246.27,Sold,Suresh Iyer,2020-10-13,2012,Yes
+277,Pune,Sector-9,Apartment,447,1,2,17003598,11974.36,Available,Suresh Iyer,2019-01-23,2006,Yes
+278,Hyderabad,Sector-5,Apartment,878,2,4,21166881,15065.4,Available,Neha Patel,2024-07-13,1998,Yes
+279,Delhi,Sector-37,Studio,3585,4,1,3199119,917.97,Under Construction,Suresh Iyer,2023-03-04,2000,No
+280,Hyderabad,Sector-18,Studio,1567,1,5,7779749,3292.32,Under Construction,Neha Patel,2020-05-29,2010,No
+281,Mumbai,Sector-6,Independent House,3487,2,4,17573610,8862.13,Under Construction,Karan Mehta,2024-03-05,2002,Yes
+282,Ahmedabad,Sector-35,Studio,3168,5,5,13549802,4540.82,Sold,Neha Patel,2022-04-16,2000,Yes
+283,Bangalore,Sector-2,Independent House,829,4,5,21535900,6569.83,Under Construction,Rohit Verma,2021-07-30,2000,Yes
+284,Bangalore,Sector-18,Commercial,808,2,5,23540712,6666.87,Sold,Rohit Verma,2020-10-12,2000,Yes
+285,Chennai,Sector-38,Apartment,3230,5,5,12170455,8038.61,Under Construction,Rohit Verma,2024-08-23,2021,No
+286,Delhi,Sector-32,Apartment,1089,1,2,11870100,5541.6,Available,Karan Mehta,2024-01-30,2010,Yes
+287,Bangalore,Sector-9,Independent House,1803,3,1,22106943,41790.06,Available,Karan Mehta,2021-09-20,2017,Yes
+288,Chennai,Sector-5,Independent House,3590,5,1,19159525,6166.57,Sold,Neha Patel,2019-03-31,1999,Yes
+289,Ahmedabad,Sector-42,Independent House,1777,6,5,22950207,7011.98,Available,Karan Mehta,2022-11-25,2021,Yes
+290,Hyderabad,Sector-9,Villa,364,6,5,11795279,3316.08,Under Construction,Amit Sharma,2022-03-30,2000,No
+291,Pune,Sector-32,Villa,3062,6,1,22962984,9988.25,Sold,Neha Patel,2020-06-23,2000,Yes
+292,Mumbai,Sector-17,Villa,2394,6,1,16486413,5118.41,Sold,Amit Sharma,2021-10-07,2018,Yes
+293,Ahmedabad,Sector-47,Studio,1712,4,4,14449900,4185.95,Sold,Karan Mehta,2018-07-17,2007,Yes
+294,Bangalore,Sector-11,Studio,953,1,3,20896323,40654.32,Sold,Neha Patel,2023-05-18,1998,Yes
+295,Kolkata,Sector-11,Apartment,4831,1,3,7207783,1674.67,Under Construction,Amit Sharma,2021-11-01,2008,Yes
+296,Delhi,Sector-4,Apartment,3062,2,2,16069347,4340.72,Under Construction,Karan Mehta,2024-10-23,2018,No
+297,Bangalore,Sector-7,Apartment,3568,5,5,11479109,2626.2,Available,Amit Sharma,2021-02-27,2006,Yes
+298,Hyderabad,Sector-43,Commercial,4284,2,1,4440319,7929.14,Available,Rohit Verma,2022-10-18,2015,No
+299,Pune,Sector-20,Studio,4207,4,3,17390394,15867.15,Under Construction,Karan Mehta,2018-12-02,2007,Yes
+300,Chennai,Sector-12,Studio,715,3,4,14299176,3438.13,Sold,Rohit Verma,2022-02-28,2021,No
+301,Delhi,Sector-49,Apartment,1052,6,3,3568274,745.72,Sold,Karan Mehta,2024-04-30,2002,Yes
+302,Kolkata,Sector-35,Studio,2280,4,3,19034951,19111.4,Sold,Amit Sharma,2022-05-05,2011,Yes
+303,Delhi,Sector-11,Villa,1928,2,1,16567273,4339.25,Available,Suresh Iyer,2019-05-08,2001,Yes
+304,Chennai,Sector-47,Apartment,1062,4,5,10153230,2816.43,Under Construction,Neha Patel,2024-09-03,2022,No
+305,Mumbai,Sector-45,Commercial,4630,4,1,16873203,4505.53,Available,Rohit Verma,2023-10-30,2013,Yes
+306,Pune,Sector-19,Commercial,3166,4,3,20380533,5844.72,Under Construction,Suresh Iyer,2019-03-09,2013,No
+307,Hyderabad,Sector-26,Villa,3640,1,4,7278064,2374.57,Under Construction,Rohit Verma,2018-06-03,1996,No
+308,Mumbai,Sector-22,Independent House,2897,3,4,13997036,12129.15,Available,Rohit Verma,2021-01-05,2004,No
+309,Kolkata,Sector-39,Apartment,1889,4,2,10540234,2860.31,Under Construction,Suresh Iyer,2021-08-07,2019,No
+310,Delhi,Sector-5,Independent House,4501,4,2,18789582,4045.99,Under Construction,Amit Sharma,2018-08-19,2000,Yes
+311,Bangalore,Sector-3,Studio,764,3,2,3433658,1323.69,Sold,Suresh Iyer,2020-04-02,2011,No
+312,Mumbai,Sector-16,Independent House,4354,5,4,24356418,13501.34,Sold,Karan Mehta,2019-05-23,2012,No
+313,Hyderabad,Sector-48,Apartment,2685,1,4,6986606,9241.54,Available,Karan Mehta,2021-11-11,2019,Yes
+314,Bangalore,Sector-44,Villa,2554,6,4,23222464,5099.36,Available,Amit Sharma,2020-06-25,2010,Yes
+315,Mumbai,Sector-15,Independent House,2852,6,3,21670976,5671.55,Sold,Neha Patel,2019-12-11,2009,No
+316,Hyderabad,Sector-44,Commercial,3603,5,1,17159786,41853.14,Under Construction,Neha Patel,2020-06-12,2012,No
+317,Pune,Sector-31,Apartment,3104,3,3,24465094,9344.96,Sold,Neha Patel,2021-05-07,2001,Yes
+318,Mumbai,Sector-39,Studio,2968,6,2,9563199,17138.35,Under Construction,Suresh Iyer,2023-10-20,2004,No
+319,Kolkata,Sector-48,Apartment,1905,3,2,15076086,3188.01,Under Construction,Suresh Iyer,2022-09-11,2024,No
+320,Delhi,Sector-43,Commercial,1833,3,1,11572866,2751.51,Available,Neha Patel,2023-09-09,2018,Yes
+321,Pune,Sector-15,Independent House,2179,6,3,23459182,6183.23,Sold,Neha Patel,2021-10-06,2003,No
+322,Ahmedabad,Sector-4,Commercial,933,4,2,5452090,1225.46,Available,Suresh Iyer,2023-03-15,2011,No
+323,Delhi,Sector-9,Villa,3157,4,5,3314018,808.69,Available,Neha Patel,2022-08-20,2022,Yes
+324,Chennai,Sector-41,Villa,2917,6,1,17860498,46032.21,Sold,Neha Patel,2018-11-28,2001,Yes
+325,Ahmedabad,Sector-49,Apartment,1410,5,4,6816200,1762.66,Sold,Suresh Iyer,2024-06-18,2010,No
+326,Bangalore,Sector-47,Independent House,465,3,5,2765851,1447.33,Available,Amit Sharma,2018-01-20,2015,Yes
+327,Chennai,Sector-20,Villa,1191,4,5,24770828,8670.22,Available,Amit Sharma,2020-07-15,2021,Yes
+328,Ahmedabad,Sector-47,Commercial,4643,3,4,11258561,7786.0,Sold,Suresh Iyer,2021-05-06,2006,Yes
+329,Mumbai,Sector-15,Villa,1424,2,1,15035577,3353.91,Available,Amit Sharma,2019-11-07,2006,Yes
+330,Hyderabad,Sector-50,Commercial,748,5,1,22985610,18611.83,Under Construction,Amit Sharma,2022-03-17,1996,Yes
+331,Kolkata,Sector-8,Commercial,2420,4,2,16408713,8071.18,Under Construction,Amit Sharma,2022-09-04,2004,No
+332,Hyderabad,Sector-40,Commercial,1473,4,1,23729239,5226.7,Under Construction,Karan Mehta,2019-02-18,1998,No
+333,Ahmedabad,Sector-13,Commercial,1986,3,5,5065618,2530.28,Sold,Suresh Iyer,2019-04-12,2004,Yes
+334,Ahmedabad,Sector-14,Studio,3058,2,1,19892484,43816.04,Under Construction,Amit Sharma,2018-06-11,2024,Yes
+335,Ahmedabad,Sector-10,Apartment,4541,1,1,23948650,9790.94,Under Construction,Rohit Verma,2024-06-09,2009,No
+336,Mumbai,Sector-7,Villa,673,3,3,17078563,5866.91,Sold,Amit Sharma,2020-12-17,1998,Yes
+337,Delhi,Sector-22,Independent House,3935,5,3,6143746,5529.92,Sold,Neha Patel,2018-02-09,2000,Yes
+338,Ahmedabad,Sector-18,Studio,4267,4,2,14930168,11700.76,Available,Amit Sharma,2022-06-30,2022,Yes
+339,Ahmedabad,Sector-37,Studio,1834,5,4,15459573,4703.25,Under Construction,Amit Sharma,2019-03-01,2022,Yes
+340,Pune,Sector-27,Studio,726,1,3,17878682,6114.46,Available,Karan Mehta,2023-06-02,2019,Yes
+341,Pune,Sector-28,Villa,4297,3,4,18918094,12072.81,Under Construction,Karan Mehta,2021-10-17,1996,Yes
+342,Ahmedabad,Sector-32,Villa,963,4,3,18464032,7948.36,Sold,Neha Patel,2019-10-05,1996,Yes
+343,Kolkata,Sector-26,Villa,995,4,4,23086147,5742.82,Available,Suresh Iyer,2024-03-04,2009,No
+344,Mumbai,Sector-7,Studio,3727,1,5,18189080,3751.87,Available,Amit Sharma,2019-05-02,2020,No
+345,Bangalore,Sector-42,Studio,3142,3,1,20368750,9360.64,Sold,Neha Patel,2023-09-14,2012,No
+346,Pune,Sector-7,Villa,367,3,3,16684469,6087.0,Under Construction,Karan Mehta,2022-01-28,2006,Yes
+347,Ahmedabad,Sector-9,Studio,1226,3,5,7008140,3586.56,Available,Amit Sharma,2018-07-07,2024,No
+348,Bangalore,Sector-46,Independent House,1232,4,1,16835919,12388.46,Sold,Suresh Iyer,2020-06-02,2016,Yes
+349,Mumbai,Sector-36,Studio,4306,5,2,1645546,928.64,Under Construction,Rohit Verma,2023-08-06,1998,No
+350,Chennai,Sector-33,Studio,3779,5,2,21839380,8428.94,Sold,Neha Patel,2024-09-25,2004,No
+351,Kolkata,Sector-39,Commercial,2798,6,5,6136551,2100.84,Under Construction,Karan Mehta,2019-07-01,2015,Yes
+352,Hyderabad,Sector-44,Independent House,1436,6,2,8536790,1906.81,Under Construction,Neha Patel,2020-04-02,2017,Yes
+353,Ahmedabad,Sector-38,Commercial,3769,6,5,20366993,7565.75,Sold,Amit Sharma,2021-12-13,2011,Yes
+354,Delhi,Sector-4,Apartment,1987,3,2,14279887,5294.73,Under Construction,Neha Patel,2018-04-14,1999,Yes
+355,Mumbai,Sector-23,Studio,1189,5,5,8345134,3815.79,Under Construction,Karan Mehta,2021-04-23,2007,Yes
+356,Hyderabad,Sector-45,Apartment,3475,4,4,24858196,8539.4,Under Construction,Amit Sharma,2023-09-24,1995,No
+357,Ahmedabad,Sector-15,Independent House,4827,6,5,22322595,11394.89,Under Construction,Rohit Verma,2020-04-11,2004,No
+358,Pune,Sector-12,Villa,4559,1,4,24406230,35786.26,Sold,Neha Patel,2019-12-28,2012,No
+359,Hyderabad,Sector-1,Independent House,4170,6,2,6899876,10191.84,Available,Neha Patel,2019-06-17,2014,Yes
+360,Chennai,Sector-5,Independent House,4654,2,2,17960158,3892.54,Available,Karan Mehta,2021-05-18,2000,No
+361,Kolkata,Sector-6,Independent House,2162,2,3,19519936,6374.9,Sold,Neha Patel,2024-02-03,2001,No
+362,Mumbai,Sector-8,Independent House,4000,2,5,23286896,9921.98,Available,Neha Patel,2024-04-18,2007,Yes
+363,Hyderabad,Sector-2,Commercial,3421,5,5,10109750,2527.44,Sold,Amit Sharma,2022-04-30,2004,Yes
+364,Pune,Sector-7,Villa,4757,5,1,18743444,21155.13,Available,Rohit Verma,2021-08-05,2022,No
+365,Kolkata,Sector-42,Apartment,1609,1,4,8398105,2738.21,Available,Amit Sharma,2019-03-02,1997,Yes
+366,Pune,Sector-37,Villa,2468,4,4,9952629,2460.48,Under Construction,Suresh Iyer,2019-12-31,2008,No
+367,Pune,Sector-35,Apartment,868,6,5,14569513,20179.38,Under Construction,Amit Sharma,2018-03-11,2006,Yes
+368,Hyderabad,Sector-39,Apartment,2656,4,4,24514268,6836.1,Under Construction,Amit Sharma,2021-04-02,2010,Yes
+369,Delhi,Sector-48,Studio,4820,3,2,8877469,3180.75,Under Construction,Neha Patel,2023-12-26,1995,Yes
+370,Mumbai,Sector-37,Commercial,3578,5,5,2901674,2771.42,Sold,Rohit Verma,2019-05-20,2018,No
+371,Delhi,Sector-11,Villa,2158,5,3,15346387,7906.43,Available,Rohit Verma,2020-05-17,2016,Yes
+372,Pune,Sector-19,Apartment,2403,1,2,16977491,3910.96,Sold,Neha Patel,2024-02-27,1999,Yes
+373,Pune,Sector-13,Independent House,4330,4,3,11067614,3877.93,Under Construction,Karan Mehta,2019-02-14,1999,No
+374,Delhi,Sector-1,Independent House,2366,2,4,15871611,6067.13,Sold,Rohit Verma,2021-07-19,2016,No
+375,Ahmedabad,Sector-23,Independent House,4339,5,1,17030614,9519.63,Under Construction,Karan Mehta,2023-05-20,1997,No
+376,Bangalore,Sector-17,Apartment,967,1,5,19573022,32352.1,Under Construction,Karan Mehta,2019-07-28,2007,Yes
+377,Hyderabad,Sector-35,Commercial,4217,6,2,20008423,5979.8,Sold,Rohit Verma,2018-05-31,2023,No
+378,Pune,Sector-26,Independent House,4463,1,2,17092782,10007.48,Under Construction,Rohit Verma,2019-07-03,2009,Yes
+379,Delhi,Sector-48,Studio,3289,1,2,20503795,4720.03,Available,Amit Sharma,2020-01-04,2003,No
+380,Bangalore,Sector-34,Independent House,3529,4,4,2936412,4022.48,Available,Neha Patel,2020-08-16,1998,No
+381,Delhi,Sector-25,Studio,3342,5,1,20915649,4564.74,Sold,Suresh Iyer,2020-12-14,2024,Yes
+382,Chennai,Sector-23,Studio,4299,5,1,15117804,3388.88,Available,Suresh Iyer,2023-10-17,2000,Yes
+383,Hyderabad,Sector-14,Villa,1881,2,3,18765140,14226.79,Under Construction,Rohit Verma,2018-11-12,2008,No
+384,Ahmedabad,Sector-31,Villa,1670,6,4,17657017,33127.61,Available,Amit Sharma,2019-04-10,1999,Yes
+385,Mumbai,Sector-37,Villa,808,2,3,22623871,12403.44,Under Construction,Suresh Iyer,2019-07-06,2014,Yes
+386,Bangalore,Sector-29,Commercial,4211,4,2,4377242,2038.77,Sold,Karan Mehta,2021-03-07,1999,Yes
+387,Delhi,Sector-47,Independent House,4064,5,5,10375841,11364.56,Available,Suresh Iyer,2023-09-24,2007,Yes
+388,Bangalore,Sector-34,Commercial,3788,2,5,2055749,1806.46,Available,Suresh Iyer,2019-03-21,2023,Yes
+389,Pune,Sector-6,Studio,1417,5,5,18388925,51222.63,Under Construction,Suresh Iyer,2023-12-17,2011,No
+390,Kolkata,Sector-15,Studio,3473,3,5,2957546,2571.78,Sold,Rohit Verma,2022-02-26,2003,No
+391,Hyderabad,Sector-39,Commercial,3697,3,2,4312451,10945.31,Under Construction,Amit Sharma,2020-08-10,2013,Yes
+392,Kolkata,Sector-42,Villa,2937,4,3,1741392,1423.87,Available,Suresh Iyer,2023-10-30,2015,No
+393,Kolkata,Sector-37,Independent House,2607,6,4,19488695,9657.43,Sold,Karan Mehta,2020-12-06,2020,No
+394,Ahmedabad,Sector-17,Independent House,3170,6,4,13922285,9400.6,Under Construction,Amit Sharma,2020-01-03,2018,Yes
+395,Delhi,Sector-7,Villa,4514,4,3,24964998,5136.83,Under Construction,Amit Sharma,2023-01-04,2000,No
+396,Delhi,Sector-31,Commercial,3916,1,1,4556425,1818.93,Available,Neha Patel,2018-01-22,1997,Yes
+397,Hyderabad,Sector-46,Commercial,820,2,4,14943410,3786.98,Available,Rohit Verma,2022-04-24,2022,No
+398,Bangalore,Sector-40,Villa,645,3,2,2627742,7465.18,Available,Amit Sharma,2020-03-08,2003,No
+399,Kolkata,Sector-26,Commercial,1990,5,1,23970129,26283.04,Available,Karan Mehta,2021-12-17,2004,No
+400,Bangalore,Sector-39,Villa,4075,4,5,10778063,27778.51,Sold,Rohit Verma,2021-11-24,2008,Yes
+401,Hyderabad,Sector-22,Apartment,4554,3,5,3928870,1637.71,Under Construction,Suresh Iyer,2024-04-07,2007,No
+402,Ahmedabad,Sector-44,Studio,574,4,1,12897123,5238.47,Available,Suresh Iyer,2020-09-23,2015,Yes
+403,Kolkata,Sector-23,Commercial,4738,1,3,12094164,5075.18,Sold,Amit Sharma,2020-07-30,2007,No
+404,Delhi,Sector-31,Independent House,3246,2,5,20107660,7873.01,Available,Rohit Verma,2018-11-08,2010,Yes
+405,Hyderabad,Sector-14,Villa,2011,2,5,9622068,2946.13,Available,Amit Sharma,2020-08-19,1998,Yes
+406,Mumbai,Sector-49,Commercial,696,4,3,22096615,7533.79,Sold,Karan Mehta,2023-07-11,2022,No
+407,Hyderabad,Sector-26,Villa,1400,1,5,7636161,2001.09,Sold,Karan Mehta,2023-07-04,1996,No
+408,Delhi,Sector-30,Apartment,4595,4,3,24529703,58683.5,Available,Rohit Verma,2022-06-01,2007,Yes
+409,Hyderabad,Sector-12,Commercial,2503,2,3,13633360,3237.56,Under Construction,Neha Patel,2021-08-25,2006,Yes
+410,Bangalore,Sector-27,Independent House,3340,4,3,15725162,3890.44,Available,Karan Mehta,2023-08-05,1999,Yes
+411,Bangalore,Sector-36,Studio,3470,2,2,10557988,6703.48,Sold,Amit Sharma,2019-02-14,2000,No
+412,Chennai,Sector-32,Independent House,2405,5,5,6012120,8124.49,Sold,Amit Sharma,2023-08-09,2017,Yes
+413,Hyderabad,Sector-31,Apartment,4035,6,3,8729883,3522.96,Sold,Neha Patel,2018-09-03,2012,No
+414,Kolkata,Sector-8,Independent House,1979,5,5,2165563,454.95,Available,Neha Patel,2021-11-10,2006,No
+415,Ahmedabad,Sector-6,Studio,2697,4,2,17857575,10370.25,Under Construction,Neha Patel,2023-09-22,2008,No
+416,Delhi,Sector-22,Villa,2918,3,3,4154555,1635.01,Under Construction,Suresh Iyer,2018-10-20,2003,No
+417,Ahmedabad,Sector-27,Villa,1856,1,2,21193759,9328.24,Under Construction,Neha Patel,2022-01-27,2018,Yes
+418,Kolkata,Sector-7,Apartment,872,4,5,7100585,8988.08,Available,Suresh Iyer,2020-05-12,2011,Yes
+419,Delhi,Sector-6,Studio,2884,2,2,10306436,3849.99,Sold,Rohit Verma,2019-03-02,1999,Yes
+420,Chennai,Sector-21,Studio,4177,5,3,2679605,553.29,Sold,Rohit Verma,2018-04-28,2017,Yes
+421,Ahmedabad,Sector-41,Commercial,3913,5,5,21551598,7467.64,Sold,Suresh Iyer,2024-08-17,2012,Yes
+422,Hyderabad,Sector-24,Studio,2478,2,3,16326371,37445.81,Available,Karan Mehta,2019-01-02,2021,Yes
+423,Ahmedabad,Sector-35,Apartment,4379,4,3,11122144,26231.47,Sold,Neha Patel,2021-11-09,2014,Yes
+424,Chennai,Sector-13,Studio,4942,4,4,19894948,8299.94,Available,Suresh Iyer,2018-01-30,2021,No
+425,Pune,Sector-28,Villa,4582,5,3,10324153,3849.42,Under Construction,Karan Mehta,2020-06-22,2020,No
+426,Pune,Sector-12,Villa,2722,1,4,7808254,1923.69,Sold,Karan Mehta,2022-08-19,2010,Yes
+427,Delhi,Sector-4,Commercial,531,2,1,2150801,808.27,Sold,Rohit Verma,2021-08-06,2017,No
+428,Pune,Sector-10,Apartment,4393,2,3,9311824,2455.65,Sold,Suresh Iyer,2018-02-03,2006,No
+429,Pune,Sector-49,Villa,809,3,4,12581305,13470.35,Under Construction,Suresh Iyer,2018-05-10,2000,Yes
+430,Mumbai,Sector-8,Villa,3502,4,2,14303613,22922.46,Available,Suresh Iyer,2020-10-21,2018,Yes
+431,Bangalore,Sector-31,Studio,2906,3,2,23847516,34312.97,Under Construction,Karan Mehta,2023-11-05,2011,Yes
+432,Hyderabad,Sector-13,Independent House,776,6,2,17647385,13841.09,Available,Suresh Iyer,2020-11-03,2005,Yes
+433,Pune,Sector-26,Villa,423,1,5,10764380,2536.97,Under Construction,Karan Mehta,2019-11-17,1999,No
+434,Delhi,Sector-32,Apartment,3122,6,1,9845734,11735.08,Sold,Rohit Verma,2019-01-02,2017,Yes
+435,Bangalore,Sector-21,Commercial,3195,4,2,17869290,34101.7,Under Construction,Suresh Iyer,2019-05-31,2006,Yes
+436,Ahmedabad,Sector-46,Studio,4929,3,5,2825015,647.35,Available,Karan Mehta,2020-10-23,2000,No
+437,Hyderabad,Sector-39,Commercial,1663,1,5,17216718,10634.17,Sold,Neha Patel,2021-08-18,2021,No
+438,Ahmedabad,Sector-1,Commercial,3455,6,2,13818258,27471.69,Under Construction,Neha Patel,2024-01-28,2019,Yes
+439,Kolkata,Sector-13,Commercial,4425,5,2,3625396,1358.33,Sold,Suresh Iyer,2021-08-06,2015,No
+440,Pune,Sector-3,Villa,1813,1,2,4729825,3857.93,Sold,Rohit Verma,2019-03-29,1998,Yes
+441,Kolkata,Sector-43,Studio,4657,5,5,23033612,9416.85,Available,Neha Patel,2024-05-27,2002,Yes
+442,Ahmedabad,Sector-6,Studio,847,3,5,8504088,2263.53,Sold,Amit Sharma,2018-02-23,2021,No
+443,Pune,Sector-20,Apartment,2118,5,1,2864093,2429.26,Under Construction,Rohit Verma,2023-12-07,2012,No
+444,Bangalore,Sector-37,Villa,4924,6,5,7980013,2127.44,Under Construction,Amit Sharma,2020-02-16,2019,No
+445,Kolkata,Sector-7,Villa,1827,5,4,23821829,5312.63,Sold,Rohit Verma,2023-02-22,2012,No
+446,Chennai,Sector-24,Studio,3877,6,3,12074846,5202.43,Under Construction,Karan Mehta,2021-12-14,2001,No
+447,Chennai,Sector-29,Studio,3602,1,1,10025816,3740.98,Under Construction,Amit Sharma,2024-03-03,2011,Yes
+448,Hyderabad,Sector-15,Villa,2929,1,3,1720413,352.18,Under Construction,Karan Mehta,2021-05-21,2013,Yes
+449,Ahmedabad,Sector-23,Villa,1483,3,3,2766220,1154.52,Available,Neha Patel,2019-01-22,2020,No
+450,Kolkata,Sector-37,Villa,982,6,3,20642372,4798.32,Available,Suresh Iyer,2019-01-12,2021,Yes
+451,Hyderabad,Sector-3,Commercial,3475,1,1,23050489,7462.12,Sold,Suresh Iyer,2024-09-04,2008,Yes
+452,Mumbai,Sector-41,Studio,793,3,5,23403634,34066.43,Sold,Karan Mehta,2020-07-17,2013,Yes
+453,Bangalore,Sector-10,Apartment,3568,4,5,18357800,4094.07,Available,Rohit Verma,2021-08-31,2008,No
+454,Delhi,Sector-22,Apartment,4248,5,1,6466472,1336.05,Sold,Neha Patel,2022-06-04,1997,No
+455,Delhi,Sector-49,Villa,4289,5,2,16079102,3699.75,Sold,Karan Mehta,2023-08-18,2001,Yes
+456,Hyderabad,Sector-50,Studio,2999,6,5,3903973,3604.78,Available,Suresh Iyer,2020-09-19,2008,No
+457,Chennai,Sector-23,Commercial,548,3,2,7891775,2455.44,Under Construction,Suresh Iyer,2021-11-27,2014,Yes
+458,Bangalore,Sector-13,Independent House,1627,6,1,3005840,2366.8,Under Construction,Amit Sharma,2022-12-10,2002,Yes
+459,Chennai,Sector-45,Apartment,2849,4,4,1960812,3658.23,Sold,Rohit Verma,2021-03-24,2018,Yes
+460,Hyderabad,Sector-36,Studio,1507,6,1,19834954,5774.37,Under Construction,Karan Mehta,2020-04-14,1996,No
+461,Hyderabad,Sector-13,Commercial,2572,1,4,3516958,8413.78,Available,Suresh Iyer,2019-11-29,2016,No
+462,Mumbai,Sector-19,Studio,2243,4,5,5120235,4395.05,Sold,Suresh Iyer,2022-01-15,2022,Yes
+463,Ahmedabad,Sector-36,Apartment,675,2,5,8173144,2870.79,Sold,Suresh Iyer,2020-02-03,2007,Yes
+464,Chennai,Sector-23,Independent House,2284,5,3,13136002,15327.89,Under Construction,Neha Patel,2018-03-17,2023,No
+465,Hyderabad,Sector-15,Villa,3149,4,2,20120674,18821.96,Under Construction,Suresh Iyer,2018-05-01,2011,Yes
+466,Delhi,Sector-28,Independent House,3047,4,5,9565170,6693.61,Available,Rohit Verma,2022-09-06,2013,Yes
+467,Delhi,Sector-28,Villa,4977,2,3,11868265,13114.1,Under Construction,Karan Mehta,2019-07-20,2018,Yes
+468,Delhi,Sector-47,Apartment,2960,4,4,12156806,4288.11,Sold,Neha Patel,2020-01-25,1999,Yes
+469,Delhi,Sector-2,Commercial,2536,5,5,5913947,2638.98,Under Construction,Rohit Verma,2019-03-14,2002,Yes
+470,Ahmedabad,Sector-9,Commercial,4190,6,3,4166752,2243.81,Sold,Suresh Iyer,2022-01-11,2010,Yes
+471,Bangalore,Sector-3,Studio,472,3,4,7984723,3674.52,Under Construction,Rohit Verma,2019-11-02,2019,Yes
+472,Ahmedabad,Sector-40,Studio,3011,4,2,7441758,1931.92,Sold,Amit Sharma,2018-09-28,2014,No
+473,Mumbai,Sector-34,Apartment,4049,4,1,14725503,6234.34,Under Construction,Karan Mehta,2021-07-05,2007,Yes
+474,Mumbai,Sector-13,Independent House,3950,4,3,14498914,5385.93,Sold,Rohit Verma,2024-04-03,2008,No
+475,Delhi,Sector-30,Studio,1090,6,5,24650979,19303.82,Available,Karan Mehta,2018-08-12,2023,Yes
+476,Chennai,Sector-29,Apartment,1815,4,5,15376747,7673.03,Sold,Amit Sharma,2022-05-30,2003,No
+477,Pune,Sector-8,Studio,3323,1,5,5645456,1614.83,Under Construction,Karan Mehta,2019-11-03,2014,Yes
+478,Kolkata,Sector-3,Villa,3095,5,2,19966543,11899.01,Available,Rohit Verma,2022-04-01,2019,Yes
+479,Hyderabad,Sector-47,Studio,2715,6,2,11836852,9015.12,Available,Rohit Verma,2022-09-15,1995,No
+480,Ahmedabad,Sector-32,Commercial,397,5,4,16889493,7349.65,Available,Karan Mehta,2018-02-20,2016,No
+481,Ahmedabad,Sector-6,Commercial,403,2,5,15262396,5807.61,Under Construction,Karan Mehta,2023-02-02,2021,Yes
+482,Delhi,Sector-4,Independent House,650,2,1,7702200,2756.69,Sold,Amit Sharma,2018-07-20,1996,Yes
+483,Delhi,Sector-44,Independent House,4955,2,4,7481023,2266.98,Available,Amit Sharma,2022-09-04,2019,No
+484,Kolkata,Sector-5,Studio,4859,1,3,13867137,3296.99,Available,Amit Sharma,2021-08-15,2017,No
+485,Kolkata,Sector-34,Villa,2062,5,1,19184955,15409.6,Under Construction,Karan Mehta,2021-09-10,1997,No
+486,Kolkata,Sector-39,Independent House,2477,5,5,11136406,3428.7,Available,Karan Mehta,2024-10-13,2013,No
+487,Ahmedabad,Sector-32,Villa,2256,6,3,22701623,11732.1,Available,Amit Sharma,2023-10-30,1995,No
+488,Kolkata,Sector-27,Apartment,3084,3,5,8456868,4048.29,Available,Rohit Verma,2019-04-29,2017,No
+489,Hyderabad,Sector-20,Commercial,4855,3,1,3776200,2945.55,Under Construction,Neha Patel,2020-11-08,2005,No
+490,Mumbai,Sector-12,Villa,3057,3,4,22169306,5232.31,Available,Rohit Verma,2024-05-19,2010,Yes
+491,Chennai,Sector-30,Studio,808,5,3,19517640,3920.78,Under Construction,Neha Patel,2023-03-02,2012,Yes
+492,Chennai,Sector-23,Apartment,1573,3,1,20874249,6673.35,Sold,Karan Mehta,2020-05-03,2021,Yes
+493,Kolkata,Sector-12,Commercial,1307,3,3,21823553,35835.06,Sold,Suresh Iyer,2024-05-27,1997,No
+494,Ahmedabad,Sector-20,Villa,4651,3,2,13968275,11007.31,Sold,Amit Sharma,2020-08-31,2019,Yes
+495,Mumbai,Sector-31,Commercial,1612,2,3,16390587,3802.92,Under Construction,Karan Mehta,2019-01-15,2004,No
+496,Delhi,Sector-14,Apartment,4113,4,5,4796775,3695.51,Available,Neha Patel,2019-08-10,2024,Yes
+497,Chennai,Sector-30,Apartment,1194,5,3,4421782,8280.49,Under Construction,Neha Patel,2024-08-31,2015,Yes
+498,Bangalore,Sector-19,Independent House,4710,3,4,8229526,6267.73,Sold,Rohit Verma,2021-08-07,2000,No
+499,Pune,Sector-14,Commercial,3219,5,3,2011930,782.85,Available,Neha Patel,2019-04-14,2013,Yes
+500,Hyderabad,Sector-40,Independent House,4778,4,1,3890514,2749.48,Available,Suresh Iyer,2019-12-03,2023,Yes
+501,Mumbai,Sector-6,Studio,3560,2,5,14371468,3591.07,Under Construction,Neha Patel,2019-03-10,2004,No
+502,Pune,Sector-49,Studio,1429,1,4,24010670,20951.72,Sold,Neha Patel,2020-03-22,2016,No
+503,Bangalore,Sector-10,Commercial,2463,3,4,9274367,5007.76,Under Construction,Neha Patel,2023-04-12,2020,No
+504,Mumbai,Sector-5,Studio,1274,3,4,17858011,4326.07,Available,Neha Patel,2023-01-31,2019,No
+505,Delhi,Sector-33,Apartment,3673,6,1,20783002,6884.07,Under Construction,Amit Sharma,2024-10-11,2020,No
+506,Kolkata,Sector-38,Studio,2304,5,2,16967749,3507.18,Available,Suresh Iyer,2023-12-23,2007,Yes
+507,Kolkata,Sector-28,Commercial,3153,5,2,8487312,4803.23,Under Construction,Amit Sharma,2021-10-27,2018,No
+508,Ahmedabad,Sector-21,Commercial,1149,4,2,21369697,7438.11,Sold,Amit Sharma,2019-04-14,2014,Yes
+509,Chennai,Sector-32,Apartment,1091,2,2,14214143,40496.13,Available,Rohit Verma,2024-09-08,2009,No
+510,Ahmedabad,Sector-13,Villa,2943,3,5,22155174,7790.15,Sold,Neha Patel,2022-05-17,1997,Yes
+511,Delhi,Sector-19,Apartment,3374,5,1,15062614,42310.71,Under Construction,Karan Mehta,2023-09-22,2021,No
+512,Mumbai,Sector-16,Studio,3579,6,3,10969370,3147.6,Sold,Suresh Iyer,2019-03-26,2008,Yes
+513,Delhi,Sector-13,Commercial,3500,3,4,17434040,10808.46,Sold,Rohit Verma,2019-12-12,1999,Yes
+514,Mumbai,Sector-10,Studio,3927,2,1,23256332,15777.7,Under Construction,Suresh Iyer,2018-10-21,2022,No
+515,Delhi,Sector-30,Commercial,3824,5,4,15784261,4508.5,Sold,Rohit Verma,2024-10-11,2000,No
+516,Ahmedabad,Sector-47,Villa,4460,3,4,1749309,362.63,Under Construction,Neha Patel,2024-10-12,1996,Yes
+517,Chennai,Sector-8,Commercial,4294,6,1,17715787,11709.05,Under Construction,Karan Mehta,2024-05-16,2022,No
+518,Pune,Sector-34,Commercial,1074,2,4,18845948,19055.56,Under Construction,Karan Mehta,2023-03-20,2020,No
+519,Mumbai,Sector-31,Studio,4549,4,5,13027496,4250.41,Sold,Neha Patel,2018-08-05,2020,No
+520,Mumbai,Sector-45,Commercial,2840,6,5,7120641,2867.76,Available,Suresh Iyer,2021-03-30,2013,Yes
+521,Hyderabad,Sector-48,Commercial,573,3,4,3232075,3153.24,Available,Karan Mehta,2024-06-04,1997,No
+522,Hyderabad,Sector-18,Independent House,466,6,1,5947262,3341.16,Under Construction,Rohit Verma,2020-10-29,2016,No
+523,Hyderabad,Sector-45,Villa,4322,2,5,7385426,11892.8,Sold,Amit Sharma,2022-02-23,1999,Yes
+524,Kolkata,Sector-16,Studio,1720,2,5,15356231,4835.09,Available,Neha Patel,2023-07-25,2019,Yes
+525,Ahmedabad,Sector-26,Studio,2818,4,5,7123736,3146.53,Sold,Suresh Iyer,2018-08-04,2010,No
+526,Kolkata,Sector-1,Independent House,4026,4,3,19298684,4112.23,Under Construction,Amit Sharma,2019-08-18,1998,No
+527,Hyderabad,Sector-22,Independent House,2537,1,3,21984496,6185.85,Sold,Rohit Verma,2022-11-04,2018,Yes
+528,Delhi,Sector-21,Commercial,436,6,1,12821486,14151.75,Available,Suresh Iyer,2023-10-31,1998,Yes
+529,Bangalore,Sector-47,Independent House,2413,2,1,13294933,24439.22,Under Construction,Amit Sharma,2023-01-01,1996,Yes
+530,Pune,Sector-46,Apartment,1057,5,2,22910508,6681.4,Under Construction,Karan Mehta,2024-09-21,2020,Yes
+531,Delhi,Sector-17,Independent House,4175,6,1,24842262,6112.76,Sold,Suresh Iyer,2019-03-31,2017,No
+532,Pune,Sector-18,Apartment,3485,4,3,6934678,8235.96,Sold,Neha Patel,2020-11-20,2000,No
+533,Bangalore,Sector-40,Studio,1811,6,4,17999445,14539.13,Available,Karan Mehta,2018-10-12,2019,No
+534,Pune,Sector-29,Independent House,1196,1,1,22101290,23867.48,Under Construction,Neha Patel,2020-06-13,2019,No
+535,Delhi,Sector-42,Apartment,659,6,4,18200087,7188.03,Available,Neha Patel,2018-03-18,2023,No
+536,Ahmedabad,Sector-31,Studio,3658,6,1,1624277,340.23,Available,Amit Sharma,2024-06-11,2007,No
+537,Chennai,Sector-22,Independent House,3631,1,1,20533546,6144.09,Under Construction,Neha Patel,2019-05-12,1997,No
+538,Bangalore,Sector-12,Commercial,672,4,2,23236311,8304.61,Under Construction,Suresh Iyer,2021-04-02,2023,Yes
+539,Pune,Sector-41,Studio,1902,2,1,17824350,9230.63,Available,Karan Mehta,2022-01-11,2002,No
+540,Hyderabad,Sector-32,Commercial,4030,1,1,3613681,1154.9,Available,Neha Patel,2022-05-12,2020,Yes
+541,Bangalore,Sector-42,Commercial,4104,6,5,5465701,3481.34,Under Construction,Karan Mehta,2022-07-19,2002,Yes
+542,Ahmedabad,Sector-42,Apartment,4210,5,1,6250987,2673.65,Under Construction,Rohit Verma,2018-06-01,1995,Yes
+543,Pune,Sector-30,Commercial,1748,5,1,11812529,9674.47,Available,Suresh Iyer,2018-07-24,2014,Yes
+544,Kolkata,Sector-22,Studio,3006,1,5,8299508,1721.53,Available,Neha Patel,2018-09-16,2021,Yes
+545,Delhi,Sector-22,Apartment,1339,3,2,21400638,5706.84,Available,Neha Patel,2018-07-06,2012,Yes
+546,Mumbai,Sector-9,Apartment,3431,2,1,9675356,2229.86,Available,Amit Sharma,2022-12-02,1995,Yes
+547,Hyderabad,Sector-27,Studio,1389,2,2,23369295,9096.65,Under Construction,Suresh Iyer,2019-01-01,2008,Yes
+548,Mumbai,Sector-39,Villa,4445,5,1,21986255,7804.85,Sold,Suresh Iyer,2019-12-16,1995,Yes
+549,Pune,Sector-40,Independent House,4771,5,2,5442908,1310.91,Under Construction,Rohit Verma,2020-02-26,2003,Yes
+550,Delhi,Sector-44,Studio,4425,2,2,5280883,7511.92,Available,Neha Patel,2020-03-04,2004,Yes
+551,Chennai,Sector-40,Studio,704,1,1,9934972,2090.69,Available,Rohit Verma,2022-11-16,2020,Yes
+552,Pune,Sector-5,Villa,3993,5,5,18777301,6217.65,Sold,Rohit Verma,2023-06-10,2018,No
+553,Chennai,Sector-15,Apartment,2292,6,4,5195445,2613.4,Sold,Rohit Verma,2020-07-31,1997,No
+554,Mumbai,Sector-28,Villa,2120,5,4,17754025,9819.7,Sold,Neha Patel,2024-07-24,1999,No
+555,Chennai,Sector-18,Villa,3101,2,1,22707109,27096.79,Sold,Rohit Verma,2020-03-06,1998,No
+556,Delhi,Sector-49,Independent House,2151,3,5,15533263,9506.28,Under Construction,Karan Mehta,2023-02-22,2023,Yes
+557,Bangalore,Sector-6,Studio,4624,4,2,20047401,4741.58,Sold,Neha Patel,2024-06-25,1995,No
+558,Chennai,Sector-28,Commercial,2171,5,2,9815843,25104.46,Sold,Amit Sharma,2020-10-07,1996,No
+559,Kolkata,Sector-34,Studio,4276,6,1,2628118,647.96,Sold,Rohit Verma,2023-08-28,1997,Yes
+560,Delhi,Sector-23,Independent House,2308,6,1,8815083,18364.76,Sold,Neha Patel,2022-07-24,2000,No
+561,Mumbai,Sector-30,Studio,1485,6,4,21084383,11305.3,Sold,Suresh Iyer,2024-05-25,2017,Yes
+562,Chennai,Sector-34,Apartment,2779,4,3,14414405,3007.39,Under Construction,Rohit Verma,2018-10-17,2020,Yes
+563,Chennai,Sector-4,Apartment,3487,3,4,3339174,4881.83,Sold,Neha Patel,2021-10-07,2000,Yes
+564,Delhi,Sector-22,Villa,4770,1,4,8369014,4046.91,Under Construction,Rohit Verma,2024-04-15,2005,No
+565,Kolkata,Sector-18,Apartment,869,3,3,18396870,4535.72,Sold,Karan Mehta,2020-12-31,2011,Yes
+566,Hyderabad,Sector-29,Commercial,3365,6,1,19347752,10226.08,Sold,Amit Sharma,2023-04-10,1997,No
+567,Pune,Sector-7,Villa,2610,1,2,11176181,2531.41,Available,Rohit Verma,2020-01-03,2011,Yes
+568,Delhi,Sector-31,Independent House,3791,4,1,15476650,5652.54,Available,Amit Sharma,2021-04-15,1995,Yes
+569,Chennai,Sector-27,Commercial,3158,6,3,23131603,5339.71,Under Construction,Karan Mehta,2023-10-30,2021,No
+570,Delhi,Sector-20,Villa,2479,2,4,11703310,3446.2,Sold,Amit Sharma,2023-02-19,1999,No
+571,Delhi,Sector-40,Villa,4735,3,2,16798355,9405.57,Under Construction,Rohit Verma,2021-03-10,2000,Yes
+572,Chennai,Sector-37,Villa,3961,3,3,2880813,1547.99,Available,Karan Mehta,2019-04-24,2017,Yes
+573,Delhi,Sector-24,Studio,4772,2,5,13037591,4623.26,Available,Amit Sharma,2021-07-22,2007,No
+574,Chennai,Sector-10,Apartment,4824,5,3,16869296,6087.8,Sold,Neha Patel,2019-08-19,2019,Yes
+575,Chennai,Sector-45,Apartment,4273,1,2,16334600,3358.96,Available,Neha Patel,2024-05-04,1995,No
+576,Chennai,Sector-6,Independent House,800,5,2,16464360,3531.61,Available,Neha Patel,2020-06-21,2001,Yes
+577,Ahmedabad,Sector-44,Apartment,4542,4,2,19566118,4480.45,Sold,Karan Mehta,2018-12-09,2014,Yes
+578,Delhi,Sector-46,Studio,3378,4,3,14839832,33050.85,Sold,Neha Patel,2022-01-18,2006,No
+579,Pune,Sector-14,Studio,3754,4,3,20325144,12019.6,Under Construction,Suresh Iyer,2022-12-31,2018,No
+580,Pune,Sector-10,Villa,2834,4,5,21202493,6846.14,Available,Karan Mehta,2019-07-26,2019,No
+581,Kolkata,Sector-41,Independent House,3745,2,5,1722092,416.47,Under Construction,Karan Mehta,2018-12-29,2019,Yes
+582,Kolkata,Sector-19,Commercial,4368,1,3,7741339,2726.78,Sold,Karan Mehta,2020-03-27,2018,No
+583,Mumbai,Sector-10,Independent House,2808,6,4,2400601,1756.11,Under Construction,Neha Patel,2020-07-08,2008,Yes
+584,Bangalore,Sector-2,Apartment,2620,4,1,24580187,7419.31,Under Construction,Suresh Iyer,2023-07-08,2013,No
+585,Ahmedabad,Sector-45,Apartment,3407,5,5,22572050,45785.09,Sold,Rohit Verma,2020-11-22,2013,Yes
+586,Ahmedabad,Sector-45,Villa,3277,2,1,12226718,4733.53,Sold,Suresh Iyer,2019-08-22,2015,No
+587,Hyderabad,Sector-34,Apartment,4559,2,2,11225960,9987.51,Under Construction,Rohit Verma,2018-07-19,2012,No
+588,Hyderabad,Sector-18,Independent House,1135,5,5,24483683,7580.09,Available,Amit Sharma,2021-07-19,1999,No
+589,Kolkata,Sector-22,Villa,1189,2,2,17770511,3972.84,Available,Rohit Verma,2022-03-08,2020,Yes
+590,Pune,Sector-8,Villa,492,4,3,16951525,5841.32,Under Construction,Neha Patel,2022-09-06,1999,No
+591,Chennai,Sector-12,Independent House,585,6,1,19053031,8776.15,Available,Rohit Verma,2024-09-13,2017,Yes
+592,Bangalore,Sector-9,Apartment,3830,6,1,5705852,5786.87,Available,Suresh Iyer,2021-06-13,2019,No
+593,Pune,Sector-3,Commercial,835,4,1,8088446,3339.57,Available,Amit Sharma,2018-06-24,2004,Yes
+594,Bangalore,Sector-38,Villa,1863,6,3,5653822,9599.02,Available,Rohit Verma,2019-01-31,2022,No
+595,Chennai,Sector-11,Commercial,2331,5,5,13171457,14490.05,Available,Karan Mehta,2024-07-02,2019,Yes
+596,Bangalore,Sector-19,Villa,4750,1,1,8781247,4175.58,Under Construction,Suresh Iyer,2023-12-07,2006,Yes
+597,Pune,Sector-12,Independent House,3459,4,2,24099772,5282.72,Available,Suresh Iyer,2022-12-06,1998,No
+598,Pune,Sector-34,Villa,4411,3,3,17133066,3486.58,Under Construction,Amit Sharma,2019-05-22,1997,No
+599,Kolkata,Sector-19,Studio,2905,6,4,5383006,2446.82,Under Construction,Suresh Iyer,2023-07-16,2004,No
+600,Ahmedabad,Sector-44,Independent House,1818,1,4,3835695,3167.38,Sold,Suresh Iyer,2020-02-13,2011,Yes
+601,Kolkata,Sector-26,Commercial,1183,6,2,6310617,7171.16,Sold,Rohit Verma,2019-05-04,2005,Yes
+602,Pune,Sector-15,Studio,4438,3,5,15065688,5825.87,Under Construction,Suresh Iyer,2024-09-02,2006,No
+603,Ahmedabad,Sector-33,Independent House,1557,4,1,15070875,11163.61,Sold,Suresh Iyer,2024-10-06,2010,Yes
+604,Pune,Sector-48,Apartment,908,4,1,2497355,1374.44,Sold,Karan Mehta,2019-07-06,2016,No
+605,Pune,Sector-49,Apartment,4609,4,4,11658691,5817.71,Sold,Suresh Iyer,2019-09-18,2010,No
+606,Mumbai,Sector-49,Apartment,3875,1,4,13029827,3227.6,Sold,Suresh Iyer,2024-01-31,2009,No
+607,Delhi,Sector-36,Independent House,1694,4,4,2602591,1793.65,Sold,Suresh Iyer,2018-05-28,2010,Yes
+608,Ahmedabad,Sector-43,Commercial,4768,5,4,24150066,5685.04,Under Construction,Rohit Verma,2024-05-19,2011,Yes
+609,Ahmedabad,Sector-38,Studio,3239,3,3,10337934,12119.5,Available,Karan Mehta,2022-05-23,1996,Yes
+610,Mumbai,Sector-49,Independent House,3467,1,4,13206362,4156.87,Sold,Suresh Iyer,2022-02-09,2006,Yes
+611,Bangalore,Sector-42,Independent House,1045,6,1,9808544,3445.22,Available,Neha Patel,2020-09-27,2000,Yes
+612,Mumbai,Sector-30,Studio,4566,4,3,12442665,24067.05,Under Construction,Suresh Iyer,2024-01-15,2013,Yes
+613,Kolkata,Sector-21,Commercial,1150,4,1,14174770,6962.07,Sold,Suresh Iyer,2021-07-20,2011,No
+614,Hyderabad,Sector-24,Studio,2002,4,1,22130200,4669.8,Available,Neha Patel,2019-11-14,2003,Yes
+615,Kolkata,Sector-15,Commercial,1103,6,5,20744161,18422.88,Under Construction,Neha Patel,2021-05-02,2003,Yes
+616,Ahmedabad,Sector-28,Villa,3195,1,3,19319539,4308.55,Sold,Suresh Iyer,2024-05-09,2016,No
+617,Kolkata,Sector-17,Commercial,4571,4,5,15402079,8421.04,Available,Karan Mehta,2020-03-30,2022,Yes
+618,Bangalore,Sector-43,Studio,2544,6,5,18250494,4676.02,Under Construction,Amit Sharma,2024-06-20,2011,Yes
+619,Delhi,Sector-16,Villa,2809,4,4,17018478,5749.49,Available,Rohit Verma,2022-02-01,2022,No
+620,Delhi,Sector-17,Commercial,2284,4,2,11131618,8696.58,Available,Rohit Verma,2020-12-29,1995,Yes
+621,Ahmedabad,Sector-36,Studio,3807,6,1,17074615,8520.27,Available,Neha Patel,2021-06-25,1999,Yes
+622,Delhi,Sector-42,Apartment,4330,1,1,10820481,10434.41,Sold,Karan Mehta,2020-11-24,2004,Yes
+623,Pune,Sector-26,Villa,2283,1,5,13694829,3078.87,Available,Karan Mehta,2022-07-26,2016,No
+624,Bangalore,Sector-39,Apartment,2917,3,5,4528246,1277.72,Under Construction,Rohit Verma,2023-07-27,2024,No
+625,Pune,Sector-12,Villa,2599,4,4,6341163,2606.31,Under Construction,Amit Sharma,2020-06-11,2010,No
+626,Kolkata,Sector-31,Villa,2625,2,3,12119640,2856.38,Under Construction,Neha Patel,2019-04-08,2021,No
+627,Mumbai,Sector-48,Apartment,2313,3,5,23155949,6614.1,Sold,Neha Patel,2018-03-28,2023,Yes
+628,Ahmedabad,Sector-25,Apartment,3569,3,3,9431660,8660.84,Available,Neha Patel,2023-12-31,2001,Yes
+629,Chennai,Sector-50,Studio,627,3,1,22684681,5182.7,Sold,Suresh Iyer,2022-12-03,2024,No
+630,Delhi,Sector-45,Independent House,4497,1,3,4868716,1282.25,Under Construction,Karan Mehta,2022-09-27,2018,No
+631,Mumbai,Sector-49,Apartment,1855,6,4,24827380,16958.59,Available,Suresh Iyer,2023-01-31,2001,No
+632,Pune,Sector-8,Villa,2394,5,2,20820955,5610.6,Sold,Suresh Iyer,2021-07-09,2010,Yes
+633,Chennai,Sector-19,Villa,1041,4,3,7320990,3978.8,Sold,Suresh Iyer,2020-12-03,2021,Yes
+634,Bangalore,Sector-6,Studio,1974,3,2,2270748,2999.67,Sold,Karan Mehta,2018-03-26,2008,No
+635,Chennai,Sector-11,Commercial,1311,1,5,4488400,1146.76,Sold,Suresh Iyer,2019-09-04,1998,Yes
+636,Hyderabad,Sector-19,Studio,3479,2,4,7893601,3865.62,Under Construction,Rohit Verma,2020-04-12,2021,No
+637,Delhi,Sector-27,Villa,585,3,3,15536858,6817.4,Under Construction,Suresh Iyer,2020-02-15,2024,Yes
+638,Ahmedabad,Sector-6,Apartment,4191,2,3,21058981,5839.98,Under Construction,Rohit Verma,2022-02-23,2017,No
+639,Hyderabad,Sector-5,Apartment,4912,1,1,21538570,7002.14,Available,Suresh Iyer,2022-09-30,2024,No
+640,Mumbai,Sector-1,Independent House,4483,5,4,24008029,8489.4,Sold,Neha Patel,2024-10-19,1999,Yes
+641,Hyderabad,Sector-11,Commercial,4387,3,4,7518733,5257.86,Available,Neha Patel,2024-07-05,2017,No
+642,Pune,Sector-21,Apartment,1397,4,3,10237775,3099.54,Sold,Neha Patel,2019-08-04,2023,No
+643,Chennai,Sector-28,Villa,2934,6,4,18846724,11860.75,Under Construction,Suresh Iyer,2020-12-16,1996,Yes
+644,Bangalore,Sector-12,Apartment,4202,3,2,3330970,797.65,Sold,Amit Sharma,2019-09-01,2023,No
+645,Chennai,Sector-46,Commercial,4324,4,4,16314942,12836.3,Under Construction,Rohit Verma,2018-06-17,1998,No
+646,Hyderabad,Sector-12,Villa,4517,3,5,8336168,3990.51,Under Construction,Amit Sharma,2019-01-19,2011,Yes
+647,Bangalore,Sector-50,Studio,1122,3,1,4078170,1522.84,Under Construction,Amit Sharma,2022-09-02,2007,No
+648,Chennai,Sector-10,Apartment,1014,4,4,5059115,1243.33,Under Construction,Neha Patel,2024-08-15,2014,Yes
+649,Ahmedabad,Sector-21,Commercial,1409,2,1,2971261,1114.08,Sold,Amit Sharma,2021-09-11,2018,Yes
+650,Kolkata,Sector-6,Studio,2440,2,2,21709550,6002.09,Available,Amit Sharma,2024-02-20,2022,Yes
+651,Kolkata,Sector-19,Villa,1337,3,4,14535994,3735.8,Under Construction,Neha Patel,2019-10-30,2023,Yes
+652,Pune,Sector-24,Commercial,1987,4,4,23831155,6752.95,Sold,Neha Patel,2022-01-10,2013,No
+653,Chennai,Sector-40,Villa,3906,6,4,15677967,14111.58,Available,Karan Mehta,2019-01-05,2005,No
+654,Delhi,Sector-32,Commercial,4648,1,3,23230206,5550.83,Sold,Amit Sharma,2020-07-07,2024,No
+655,Delhi,Sector-44,Independent House,2386,5,4,6486407,2341.66,Under Construction,Amit Sharma,2021-05-15,2012,Yes
+656,Pune,Sector-33,Studio,3733,1,4,18727332,7722.61,Sold,Neha Patel,2018-07-04,2013,Yes
+657,Pune,Sector-48,Studio,1820,2,4,2045886,2841.51,Available,Suresh Iyer,2023-08-25,2023,No
+658,Ahmedabad,Sector-49,Studio,2521,3,2,21203443,10198.87,Available,Amit Sharma,2021-07-09,2018,No
+659,Mumbai,Sector-1,Studio,1305,1,2,16055876,3770.76,Sold,Suresh Iyer,2019-03-12,2022,No
+660,Chennai,Sector-45,Studio,2829,1,2,22253395,15283.93,Available,Rohit Verma,2021-05-25,1998,Yes
+661,Bangalore,Sector-31,Villa,2330,4,5,2399772,1254.45,Available,Neha Patel,2020-02-10,2019,No
+662,Kolkata,Sector-2,Apartment,1710,2,4,17404434,4026.01,Sold,Amit Sharma,2019-08-30,2022,No
+663,Bangalore,Sector-19,Commercial,3559,1,3,9641300,23288.16,Available,Suresh Iyer,2024-07-25,2008,No
+664,Hyderabad,Sector-3,Studio,3624,4,5,21493057,4945.48,Available,Amit Sharma,2024-06-28,2011,Yes
+665,Chennai,Sector-36,Apartment,2544,6,4,20840887,4930.42,Available,Suresh Iyer,2022-09-25,2014,No
+666,Kolkata,Sector-2,Villa,2709,6,2,24904700,5938.17,Sold,Suresh Iyer,2023-01-11,2002,Yes
+667,Chennai,Sector-39,Studio,1424,3,4,24483916,6504.76,Under Construction,Neha Patel,2024-08-04,2020,No
+668,Bangalore,Sector-19,Apartment,4305,2,2,22365567,11272.97,Available,Karan Mehta,2019-10-26,2010,Yes
+669,Hyderabad,Sector-16,Villa,4911,1,1,18066664,5493.06,Sold,Neha Patel,2022-08-31,2016,Yes
+670,Mumbai,Sector-5,Independent House,3877,1,5,18393948,8334.37,Available,Karan Mehta,2019-12-17,2002,No
+671,Chennai,Sector-50,Apartment,4913,3,2,12919385,2825.76,Under Construction,Amit Sharma,2020-11-22,2017,Yes
+672,Pune,Sector-7,Commercial,1184,5,1,16838926,3737.83,Available,Rohit Verma,2022-11-29,2015,Yes
+673,Delhi,Sector-47,Independent House,3966,5,4,13634572,11723.62,Available,Neha Patel,2020-04-21,2005,Yes
+674,Ahmedabad,Sector-27,Apartment,2359,4,3,8274315,3065.7,Under Construction,Rohit Verma,2019-05-19,1997,No
+675,Chennai,Sector-41,Villa,1591,5,4,15425378,6951.5,Available,Suresh Iyer,2022-03-06,2008,No
+676,Chennai,Sector-2,Studio,1542,1,5,18819297,20455.76,Available,Neha Patel,2023-02-23,2005,No
+677,Mumbai,Sector-26,Apartment,1586,5,1,16065048,3486.34,Sold,Suresh Iyer,2019-11-05,2007,No
+678,Mumbai,Sector-18,Commercial,1553,6,4,13048004,3257.93,Under Construction,Rohit Verma,2021-07-08,2023,No
+679,Kolkata,Sector-50,Villa,2820,1,1,23268672,4896.61,Sold,Suresh Iyer,2021-11-15,2018,Yes
+680,Hyderabad,Sector-14,Apartment,4541,5,3,19645908,4252.36,Sold,Rohit Verma,2023-11-02,1995,Yes
+681,Hyderabad,Sector-16,Independent House,3813,5,1,21381121,25423.45,Sold,Neha Patel,2024-01-21,2015,No
+682,Pune,Sector-29,Independent House,392,4,3,3101649,1357.99,Under Construction,Karan Mehta,2019-05-23,2013,Yes
+683,Hyderabad,Sector-43,Commercial,1496,6,4,11539540,2504.78,Under Construction,Rohit Verma,2021-12-05,1998,No
+684,Bangalore,Sector-50,Independent House,4071,1,2,21041062,5483.73,Sold,Amit Sharma,2023-10-17,1997,Yes
+685,Ahmedabad,Sector-14,Studio,989,3,5,5864200,1607.07,Under Construction,Karan Mehta,2022-10-07,2011,No
+686,Ahmedabad,Sector-41,Studio,3955,6,4,21105981,5605.84,Available,Rohit Verma,2020-12-16,2011,Yes
+687,Delhi,Sector-46,Commercial,4684,1,2,16858293,4131.93,Sold,Amit Sharma,2023-06-09,2018,Yes
+688,Pune,Sector-39,Studio,1253,1,3,13892727,5103.87,Available,Karan Mehta,2024-04-08,1999,Yes
+689,Chennai,Sector-20,Independent House,4330,1,2,11731571,7748.73,Under Construction,Suresh Iyer,2022-03-02,1996,No
+690,Delhi,Sector-48,Studio,367,1,5,8733713,2724.18,Available,Amit Sharma,2021-03-07,2008,No
+691,Ahmedabad,Sector-22,Studio,4243,6,5,11891870,8275.48,Available,Karan Mehta,2024-06-05,2015,No
+692,Ahmedabad,Sector-10,Independent House,1081,5,5,23888213,6447.56,Sold,Rohit Verma,2023-01-17,2023,No
+693,Mumbai,Sector-43,Studio,2622,6,1,19652761,11519.79,Under Construction,Amit Sharma,2021-10-20,2013,No
+694,Pune,Sector-42,Commercial,1047,2,5,23147966,4834.58,Under Construction,Amit Sharma,2024-04-17,2013,Yes
+695,Mumbai,Sector-8,Commercial,1822,1,3,18365759,9024.94,Available,Karan Mehta,2023-05-04,2009,Yes
+696,Chennai,Sector-26,Commercial,718,4,1,21862668,6975.96,Sold,Rohit Verma,2023-12-26,2008,Yes
+697,Kolkata,Sector-17,Apartment,1289,1,5,12149587,7035.08,Sold,Rohit Verma,2023-12-03,2000,No
+698,Hyderabad,Sector-27,Villa,832,5,3,6675011,3635.63,Available,Amit Sharma,2019-01-03,2004,No
+699,Delhi,Sector-27,Independent House,2462,4,1,12238809,15812.41,Available,Rohit Verma,2019-02-09,2019,Yes
+700,Kolkata,Sector-8,Independent House,846,3,4,18566497,3803.83,Sold,Amit Sharma,2023-07-13,2010,Yes
+701,Bangalore,Sector-2,Independent House,4888,5,1,22758118,9614.75,Under Construction,Rohit Verma,2022-07-28,2004,No
+702,Bangalore,Sector-10,Independent House,4777,2,2,4315497,907.95,Sold,Karan Mehta,2023-01-01,2009,Yes
+703,Hyderabad,Sector-42,Villa,354,1,4,17091135,6603.99,Under Construction,Neha Patel,2018-01-05,2021,No
+704,Bangalore,Sector-38,Commercial,2654,1,2,22713344,4807.06,Under Construction,Amit Sharma,2021-12-10,2004,Yes
+705,Pune,Sector-9,Commercial,2639,4,2,24935398,5559.73,Sold,Neha Patel,2022-06-08,2015,No
+706,Bangalore,Sector-43,Independent House,3148,2,4,10660800,3506.84,Available,Rohit Verma,2023-01-29,2015,Yes
+707,Mumbai,Sector-1,Villa,3734,5,4,17489658,4903.18,Under Construction,Amit Sharma,2024-10-29,2020,Yes
+708,Ahmedabad,Sector-44,Apartment,3241,4,5,2538426,773.44,Sold,Rohit Verma,2024-01-16,2021,Yes
+709,Chennai,Sector-13,Studio,426,2,1,17025385,6417.41,Under Construction,Neha Patel,2019-05-27,2001,Yes
+710,Bangalore,Sector-32,Independent House,651,3,4,8920484,4326.13,Available,Rohit Verma,2021-05-26,2021,No
+711,Ahmedabad,Sector-11,Commercial,1937,6,5,10806239,2170.36,Available,Amit Sharma,2019-03-31,2013,Yes
+712,Hyderabad,Sector-37,Villa,4635,6,3,5775871,3006.7,Under Construction,Amit Sharma,2018-09-24,2017,No
+713,Mumbai,Sector-28,Apartment,2996,4,4,16731233,6449.97,Available,Karan Mehta,2024-04-13,2009,No
+714,Mumbai,Sector-47,Villa,734,3,4,18856261,4002.6,Sold,Neha Patel,2022-01-20,1995,No
+715,Pune,Sector-37,Apartment,2198,6,4,12730863,13275.14,Available,Rohit Verma,2020-03-08,2000,No
+716,Pune,Sector-2,Studio,3888,1,5,3608698,1168.62,Sold,Rohit Verma,2021-06-27,1998,No
+717,Mumbai,Sector-22,Commercial,2289,1,5,12935416,3281.43,Available,Suresh Iyer,2020-09-03,2013,Yes
+718,Mumbai,Sector-25,Independent House,882,2,1,3536315,890.76,Available,Neha Patel,2018-12-17,2014,No
+719,Mumbai,Sector-36,Apartment,2765,4,4,4916766,4331.95,Under Construction,Suresh Iyer,2018-09-27,2002,Yes
+720,Ahmedabad,Sector-28,Commercial,1179,3,1,14382218,3534.58,Under Construction,Neha Patel,2023-02-01,2013,Yes
+721,Mumbai,Sector-39,Apartment,1936,5,2,4945693,1094.66,Sold,Neha Patel,2019-03-19,2008,No
+722,Bangalore,Sector-9,Apartment,845,2,3,7738554,1974.12,Under Construction,Neha Patel,2022-12-27,2004,Yes
+723,Hyderabad,Sector-39,Independent House,2734,3,1,17254603,3759.17,Under Construction,Rohit Verma,2019-08-27,1996,Yes
+724,Mumbai,Sector-28,Independent House,1950,2,2,20272024,22276.95,Sold,Rohit Verma,2023-09-09,2016,No
+725,Chennai,Sector-38,Commercial,3099,5,3,21624683,5722.33,Sold,Rohit Verma,2023-03-30,1998,No
+726,Bangalore,Sector-1,Villa,2236,4,5,18140672,8654.9,Available,Suresh Iyer,2018-06-22,2018,No
+727,Kolkata,Sector-12,Apartment,3322,1,1,8389273,2556.93,Available,Karan Mehta,2022-03-20,1998,Yes
+728,Bangalore,Sector-41,Commercial,3298,1,1,16277644,8216.88,Available,Neha Patel,2021-04-05,2000,Yes
+729,Chennai,Sector-36,Villa,1812,2,1,7348018,4100.46,Sold,Amit Sharma,2020-12-09,1995,Yes
+730,Pune,Sector-22,Villa,2849,4,2,23473763,6949.01,Sold,Rohit Verma,2022-04-02,2011,No
+731,Delhi,Sector-9,Villa,1920,5,4,5475976,1603.51,Sold,Karan Mehta,2018-09-25,2008,Yes
+732,Bangalore,Sector-35,Independent House,1567,3,2,22170469,28206.7,Under Construction,Neha Patel,2018-07-09,2022,Yes
+733,Ahmedabad,Sector-14,Apartment,4205,6,5,21098547,23948.41,Available,Karan Mehta,2023-09-13,2007,No
+734,Ahmedabad,Sector-12,Independent House,3412,5,4,18911138,4295.06,Sold,Neha Patel,2023-08-05,2013,No
+735,Mumbai,Sector-14,Villa,2012,4,2,23301564,6485.27,Available,Neha Patel,2024-07-19,2008,No
+736,Chennai,Sector-17,Commercial,1044,2,1,6775069,2448.53,Sold,Karan Mehta,2024-05-29,2006,Yes
+737,Ahmedabad,Sector-33,Commercial,3105,4,4,2880527,689.12,Sold,Suresh Iyer,2024-07-19,2006,No
+738,Kolkata,Sector-2,Villa,3968,2,3,10661013,10979.42,Sold,Amit Sharma,2021-07-22,2004,Yes
+739,Pune,Sector-8,Apartment,3301,1,5,9141739,4593.84,Sold,Rohit Verma,2021-02-06,2016,No
+740,Hyderabad,Sector-13,Commercial,1479,6,5,11657449,4683.59,Available,Neha Patel,2020-10-21,2004,No
+741,Mumbai,Sector-31,Commercial,1572,4,2,15114995,6845.56,Under Construction,Rohit Verma,2022-07-13,2010,Yes
+742,Ahmedabad,Sector-47,Studio,3140,1,3,21196573,11227.0,Sold,Suresh Iyer,2023-10-14,2001,No
+743,Mumbai,Sector-24,Villa,1401,3,1,20238365,4554.09,Under Construction,Neha Patel,2023-01-18,2005,Yes
+744,Kolkata,Sector-49,Commercial,2804,3,5,15784770,29231.06,Under Construction,Amit Sharma,2022-09-13,2024,Yes
+745,Kolkata,Sector-25,Villa,3550,1,5,12581368,3579.34,Available,Suresh Iyer,2019-09-22,1998,No
+746,Hyderabad,Sector-6,Villa,1204,6,5,16651011,9224.94,Available,Karan Mehta,2024-05-21,2010,Yes
+747,Pune,Sector-25,Independent House,2036,2,3,8177289,1760.45,Available,Suresh Iyer,2020-02-04,1996,No
+748,Delhi,Sector-21,Studio,3553,2,1,1870678,1329.55,Under Construction,Suresh Iyer,2023-10-25,2010,Yes
+749,Delhi,Sector-14,Independent House,3890,6,4,8428308,5108.07,Under Construction,Karan Mehta,2022-05-13,2004,Yes
+750,Ahmedabad,Sector-18,Villa,410,2,4,24479280,28008.33,Sold,Karan Mehta,2023-08-21,2020,Yes
+751,Ahmedabad,Sector-30,Studio,670,6,1,12535766,4629.16,Under Construction,Suresh Iyer,2023-11-24,2006,No
+752,Delhi,Sector-27,Villa,1821,5,4,22069789,5382.88,Sold,Rohit Verma,2022-05-21,2017,Yes
+753,Mumbai,Sector-16,Villa,2592,6,5,24942627,9099.83,Under Construction,Amit Sharma,2022-05-31,2017,Yes
+754,Pune,Sector-24,Apartment,1211,5,3,15300204,4125.16,Sold,Rohit Verma,2023-07-15,2003,Yes
+755,Ahmedabad,Sector-2,Apartment,4133,4,3,2997707,827.87,Available,Suresh Iyer,2023-09-04,1996,Yes
+756,Delhi,Sector-21,Studio,4321,4,1,5348113,5212.59,Under Construction,Rohit Verma,2020-10-23,2017,No
+757,Hyderabad,Sector-11,Villa,497,5,1,17297014,9604.12,Sold,Amit Sharma,2019-07-29,2012,No
+758,Mumbai,Sector-44,Independent House,1607,4,3,4103330,2270.8,Available,Amit Sharma,2019-11-21,2023,Yes
+759,Mumbai,Sector-41,Commercial,1192,4,3,24878794,6239.98,Available,Karan Mehta,2022-12-16,1995,Yes
+760,Bangalore,Sector-24,Villa,1988,1,1,8269205,2173.82,Available,Amit Sharma,2022-03-26,2005,Yes
+761,Pune,Sector-43,Villa,1718,1,4,8901028,1957.13,Available,Neha Patel,2018-09-16,2005,Yes
+762,Kolkata,Sector-28,Apartment,2253,2,1,19676524,6015.45,Sold,Rohit Verma,2020-04-28,1995,No
+763,Kolkata,Sector-14,Studio,2153,1,3,1902028,564.07,Available,Amit Sharma,2021-07-19,2023,Yes
+764,Ahmedabad,Sector-7,Commercial,1754,3,1,11617810,3863.59,Under Construction,Suresh Iyer,2022-08-11,2016,Yes
+765,Chennai,Sector-43,Studio,903,3,1,7383133,1833.41,Sold,Karan Mehta,2021-09-22,2015,Yes
+766,Mumbai,Sector-15,Apartment,1366,3,2,21212173,5495.38,Available,Karan Mehta,2023-08-25,1997,Yes
+767,Ahmedabad,Sector-19,Villa,1592,4,2,14066927,21313.53,Available,Karan Mehta,2019-07-18,2009,No
+768,Chennai,Sector-42,Apartment,4616,4,3,10832374,19912.45,Available,Neha Patel,2019-07-04,2005,Yes
+769,Mumbai,Sector-43,Villa,2172,5,4,19596299,4240.71,Sold,Rohit Verma,2020-04-23,2009,Yes
+770,Pune,Sector-13,Apartment,1509,2,2,17996777,16345.85,Available,Karan Mehta,2018-09-22,2012,Yes
+771,Pune,Sector-28,Studio,2901,2,2,18526342,7863.47,Sold,Rohit Verma,2020-08-25,2014,Yes
+772,Ahmedabad,Sector-41,Villa,2577,4,1,11074854,3361.11,Sold,Suresh Iyer,2021-05-26,2000,No
+773,Kolkata,Sector-49,Villa,4298,1,4,15683366,4072.54,Available,Neha Patel,2022-12-13,2014,Yes
+774,Hyderabad,Sector-25,Studio,2855,4,3,7395490,2160.53,Under Construction,Karan Mehta,2024-03-14,2010,Yes
+775,Ahmedabad,Sector-13,Villa,1903,1,1,6085426,1367.2,Under Construction,Neha Patel,2021-09-26,2010,No
+776,Chennai,Sector-25,Studio,2871,6,5,14742246,15800.91,Sold,Amit Sharma,2022-08-31,2024,Yes
+777,Delhi,Sector-13,Studio,2441,6,3,20478675,4526.67,Under Construction,Suresh Iyer,2022-04-26,2015,No
+778,Kolkata,Sector-28,Villa,2335,4,1,23340792,7051.6,Under Construction,Amit Sharma,2018-08-25,2017,Yes
+779,Ahmedabad,Sector-44,Villa,2433,2,5,21815048,13047.28,Available,Amit Sharma,2020-12-06,2019,Yes
+780,Pune,Sector-34,Villa,3814,2,4,14843487,6131.14,Under Construction,Neha Patel,2022-04-24,2011,No
+781,Kolkata,Sector-49,Apartment,1245,6,5,11834055,3731.96,Available,Neha Patel,2024-07-28,2018,Yes
+782,Hyderabad,Sector-1,Villa,4378,1,1,24954849,27066.0,Under Construction,Suresh Iyer,2022-06-19,2011,No
+783,Delhi,Sector-12,Independent House,1876,6,2,15960268,8093.44,Sold,Rohit Verma,2021-03-27,2011,Yes
+784,Bangalore,Sector-12,Villa,833,6,2,20528454,10686.34,Sold,Suresh Iyer,2023-01-20,2009,Yes
+785,Hyderabad,Sector-6,Studio,1371,3,1,4177972,1325.5,Available,Karan Mehta,2019-11-12,2002,No
+786,Pune,Sector-1,Apartment,2529,1,5,24075575,34791.29,Available,Rohit Verma,2023-06-11,2011,Yes
+787,Hyderabad,Sector-32,Studio,3110,5,4,21732814,6994.79,Sold,Neha Patel,2022-03-19,2005,Yes
+788,Kolkata,Sector-25,Commercial,818,3,3,23816324,20355.83,Available,Suresh Iyer,2022-01-19,2022,No
+789,Pune,Sector-34,Independent House,2386,3,4,2361692,556.74,Under Construction,Suresh Iyer,2019-07-23,2016,Yes
+790,Chennai,Sector-2,Independent House,724,6,3,22910185,5743.34,Available,Karan Mehta,2018-01-13,2010,No
+791,Kolkata,Sector-31,Apartment,3502,3,5,13188148,6770.1,Under Construction,Rohit Verma,2018-11-30,2022,Yes
+792,Pune,Sector-20,Commercial,4174,2,4,18207592,14038.24,Sold,Karan Mehta,2019-06-08,2002,Yes
+793,Pune,Sector-7,Studio,589,2,3,7218782,2067.83,Sold,Rohit Verma,2020-05-16,2018,No
+794,Pune,Sector-43,Villa,4728,6,4,24001644,22019.86,Under Construction,Neha Patel,2023-05-05,2022,Yes
+795,Pune,Sector-42,Independent House,3438,6,4,21655456,4372.19,Sold,Rohit Verma,2024-06-17,2002,No
+796,Pune,Sector-8,Apartment,3137,6,5,11263551,5956.4,Under Construction,Amit Sharma,2019-04-19,2013,No
+797,Kolkata,Sector-37,Apartment,2896,1,5,12015029,2536.42,Available,Suresh Iyer,2019-06-06,2008,No
+798,Delhi,Sector-34,Commercial,2169,1,4,24293598,57161.41,Under Construction,Suresh Iyer,2022-02-04,2005,Yes
+799,Ahmedabad,Sector-44,Studio,1557,5,3,8845207,5728.76,Under Construction,Amit Sharma,2021-04-30,2014,No
+800,Pune,Sector-18,Commercial,4268,6,2,18357008,4167.31,Sold,Suresh Iyer,2021-06-19,1996,No
+801,Bangalore,Sector-45,Apartment,1816,4,4,8567002,3059.64,Under Construction,Rohit Verma,2019-09-18,1995,No
+802,Ahmedabad,Sector-23,Studio,3553,1,5,15674649,5875.06,Sold,Rohit Verma,2021-10-14,2017,No
+803,Chennai,Sector-49,Commercial,793,6,3,5892298,1437.85,Under Construction,Rohit Verma,2019-02-03,2013,Yes
+804,Ahmedabad,Sector-19,Villa,2068,2,2,24852392,58614.13,Sold,Karan Mehta,2022-12-15,1998,Yes
+805,Delhi,Sector-4,Apartment,3262,4,2,15831469,20322.81,Available,Karan Mehta,2022-03-23,2015,No
+806,Delhi,Sector-41,Studio,2357,1,1,16056631,6912.02,Sold,Suresh Iyer,2024-08-27,2004,Yes
+807,Pune,Sector-50,Studio,3480,3,4,24712783,7357.18,Available,Amit Sharma,2022-03-18,1998,Yes
+808,Bangalore,Sector-2,Commercial,4278,3,1,17915446,9773.84,Sold,Suresh Iyer,2019-05-15,2015,No
+809,Delhi,Sector-7,Independent House,870,6,5,20673777,11091.08,Sold,Amit Sharma,2021-05-07,2007,No
+810,Pune,Sector-49,Villa,1311,2,5,18911432,10368.11,Available,Karan Mehta,2018-09-19,2009,No
+811,Delhi,Sector-37,Villa,1670,1,5,2813426,1146.93,Available,Amit Sharma,2019-05-19,1998,No
+812,Delhi,Sector-28,Apartment,2384,3,1,19767943,4292.71,Sold,Karan Mehta,2022-01-29,2009,Yes
+813,Chennai,Sector-34,Independent House,4759,5,2,17956530,15466.43,Under Construction,Amit Sharma,2024-06-21,2002,Yes
+814,Hyderabad,Sector-14,Villa,4872,2,5,6253566,1900.2,Sold,Rohit Verma,2020-02-10,2018,No
+815,Hyderabad,Sector-17,Studio,1687,4,4,19949857,19331.26,Sold,Suresh Iyer,2018-11-01,2017,Yes
+816,Pune,Sector-41,Independent House,1928,6,3,8337148,1678.51,Under Construction,Karan Mehta,2024-01-05,2014,Yes
+817,Chennai,Sector-28,Studio,562,5,2,6650317,6751.59,Sold,Amit Sharma,2022-09-16,2012,Yes
+818,Pune,Sector-22,Apartment,3322,3,3,15149314,9786.38,Available,Neha Patel,2024-02-25,1995,Yes
+819,Kolkata,Sector-7,Apartment,1789,5,3,8956652,2054.28,Available,Karan Mehta,2022-03-25,2006,No
+820,Pune,Sector-4,Villa,2955,4,2,10595061,3334.93,Under Construction,Karan Mehta,2024-03-09,2012,No
+821,Delhi,Sector-17,Apartment,4557,6,2,21374629,15432.95,Available,Suresh Iyer,2023-05-08,2013,No
+822,Chennai,Sector-46,Villa,3776,6,4,22947774,12410.91,Sold,Neha Patel,2018-08-05,2020,No
+823,Hyderabad,Sector-28,Commercial,2224,3,1,11124070,3899.08,Sold,Neha Patel,2023-08-20,2022,Yes
+824,Bangalore,Sector-6,Villa,820,1,3,4073397,833.18,Sold,Amit Sharma,2018-11-22,2008,Yes
+825,Pune,Sector-26,Apartment,1907,6,1,18203570,4751.65,Under Construction,Karan Mehta,2023-05-19,2018,No
+826,Mumbai,Sector-39,Studio,1730,6,5,23685321,10800.42,Available,Amit Sharma,2020-09-27,2006,Yes
+827,Mumbai,Sector-28,Studio,3455,2,3,13354496,10457.71,Sold,Rohit Verma,2023-10-06,2021,Yes
+828,Ahmedabad,Sector-19,Independent House,2095,1,5,11538747,3228.52,Available,Neha Patel,2021-04-03,2024,Yes
+829,Ahmedabad,Sector-4,Independent House,398,5,4,22228206,7309.51,Sold,Neha Patel,2023-03-12,1998,Yes
+830,Kolkata,Sector-23,Apartment,1180,4,4,7746416,3936.19,Available,Karan Mehta,2021-12-03,2011,Yes
+831,Ahmedabad,Sector-1,Villa,2399,2,4,5655469,1576.22,Sold,Neha Patel,2022-08-10,2006,No
+832,Hyderabad,Sector-7,Studio,3949,2,2,19499516,6005.39,Under Construction,Suresh Iyer,2020-01-17,1995,No
+833,Bangalore,Sector-19,Apartment,1445,4,4,5213322,1702.03,Available,Rohit Verma,2020-03-23,2016,Yes
+834,Hyderabad,Sector-8,Studio,4356,5,4,23821847,17101.11,Sold,Suresh Iyer,2023-05-18,2011,No
+835,Pune,Sector-2,Villa,1624,3,5,5182021,11240.83,Under Construction,Rohit Verma,2019-06-23,1996,No
+836,Mumbai,Sector-28,Studio,2721,3,4,21534909,20989.19,Sold,Rohit Verma,2022-10-26,2014,Yes
+837,Bangalore,Sector-18,Apartment,2508,6,2,7769989,2010.35,Available,Suresh Iyer,2023-09-26,2017,Yes
+838,Delhi,Sector-13,Commercial,1568,2,1,22005128,15355.99,Sold,Amit Sharma,2023-08-20,2003,Yes
+839,Mumbai,Sector-40,Villa,1094,1,4,15804354,4287.67,Under Construction,Neha Patel,2019-08-22,2017,Yes
+840,Kolkata,Sector-31,Apartment,4526,4,1,12780256,4496.92,Available,Neha Patel,2020-06-27,2006,No
+841,Bangalore,Sector-21,Apartment,1838,1,1,15528242,19984.87,Under Construction,Neha Patel,2021-12-08,2001,No
+842,Pune,Sector-28,Villa,2416,4,3,10900587,3529.98,Sold,Amit Sharma,2023-04-18,1998,Yes
+843,Chennai,Sector-24,Independent House,4682,5,3,5872413,2552.11,Under Construction,Neha Patel,2024-03-10,2001,No
+844,Delhi,Sector-41,Commercial,1335,1,5,5069034,2653.94,Available,Suresh Iyer,2018-12-24,2024,Yes
+845,Chennai,Sector-20,Studio,2004,5,2,19840148,28022.81,Available,Rohit Verma,2018-11-03,2008,No
+846,Chennai,Sector-29,Apartment,3922,1,4,13154780,3478.26,Under Construction,Karan Mehta,2024-04-14,2020,Yes
+847,Hyderabad,Sector-45,Villa,2722,1,5,21604260,25476.72,Under Construction,Rohit Verma,2019-11-15,2018,No
+848,Pune,Sector-11,Studio,4522,4,5,24474527,6902.01,Sold,Karan Mehta,2023-07-21,2003,Yes
+849,Delhi,Sector-37,Villa,422,5,4,1620814,362.03,Under Construction,Karan Mehta,2020-01-24,2003,No
+850,Hyderabad,Sector-36,Apartment,1751,2,1,11444315,2424.64,Available,Neha Patel,2020-06-21,1996,Yes
+851,Hyderabad,Sector-4,Villa,2070,5,1,5961779,16514.62,Under Construction,Neha Patel,2021-02-11,2015,No
+852,Hyderabad,Sector-47,Villa,3695,5,3,4293277,1426.81,Available,Amit Sharma,2021-08-22,2021,No
+853,Delhi,Sector-17,Apartment,4752,6,5,10884832,8914.69,Under Construction,Suresh Iyer,2020-06-17,2015,No
+854,Bangalore,Sector-29,Villa,3006,3,2,19984391,5568.23,Available,Suresh Iyer,2024-10-11,2002,No
+855,Ahmedabad,Sector-6,Studio,1836,4,2,6477269,3614.55,Available,Karan Mehta,2022-02-18,2010,Yes
+856,Hyderabad,Sector-11,Villa,3579,6,5,2206230,1168.55,Available,Rohit Verma,2021-03-01,1997,No
+857,Kolkata,Sector-7,Commercial,1474,6,1,16768077,14380.86,Sold,Suresh Iyer,2020-10-01,1995,Yes
+858,Mumbai,Sector-9,Villa,1034,3,2,23125231,50272.24,Available,Amit Sharma,2018-02-25,2012,No
+859,Delhi,Sector-31,Commercial,3989,2,3,8288787,2702.57,Sold,Rohit Verma,2018-12-15,2002,Yes
+860,Hyderabad,Sector-41,Commercial,1358,1,1,24721049,20739.14,Under Construction,Neha Patel,2024-02-05,1998,No
+861,Bangalore,Sector-2,Villa,3849,4,2,1540614,474.91,Under Construction,Neha Patel,2019-08-04,2002,No
+862,Delhi,Sector-8,Villa,1183,3,3,18002760,18483.33,Under Construction,Neha Patel,2019-04-06,1998,No
+863,Delhi,Sector-12,Studio,4695,3,5,2954478,1610.07,Under Construction,Suresh Iyer,2018-12-14,1999,No
+864,Pune,Sector-18,Studio,3373,3,1,13189883,35939.74,Available,Rohit Verma,2021-03-21,2005,Yes
+865,Ahmedabad,Sector-5,Apartment,3851,6,3,16488610,10741.77,Available,Neha Patel,2022-05-19,1999,Yes
+866,Chennai,Sector-32,Studio,4292,6,4,13331586,4327.03,Available,Rohit Verma,2022-04-27,2007,No
+867,Ahmedabad,Sector-35,Commercial,2235,4,1,18179985,4777.92,Under Construction,Karan Mehta,2024-02-29,2019,Yes
+868,Chennai,Sector-1,Villa,490,3,5,9391769,2219.23,Available,Amit Sharma,2018-12-24,1996,No
+869,Hyderabad,Sector-30,Villa,4867,4,2,6175785,2974.85,Available,Amit Sharma,2022-01-18,2018,Yes
+870,Delhi,Sector-25,Apartment,3829,3,1,24846527,20399.45,Under Construction,Karan Mehta,2019-04-26,1997,No
+871,Mumbai,Sector-10,Independent House,1507,1,2,6807411,6939.26,Available,Karan Mehta,2024-08-29,2021,No
+872,Ahmedabad,Sector-48,Villa,4670,6,3,7621150,1814.13,Sold,Neha Patel,2019-09-06,2009,Yes
+873,Delhi,Sector-4,Apartment,1771,5,2,5233489,11921.39,Sold,Suresh Iyer,2021-03-20,2016,No
+874,Hyderabad,Sector-46,Villa,3820,2,3,10158867,9210.21,Under Construction,Suresh Iyer,2024-03-19,1999,Yes
+875,Mumbai,Sector-15,Studio,1854,6,5,22271661,22679.9,Under Construction,Suresh Iyer,2022-06-29,2010,No
+876,Delhi,Sector-4,Independent House,3825,2,3,14266456,11523.79,Available,Amit Sharma,2022-07-18,2006,No
+877,Hyderabad,Sector-11,Commercial,1222,1,2,9537290,21725.03,Sold,Rohit Verma,2018-04-25,2012,Yes
+878,Hyderabad,Sector-6,Commercial,4976,1,5,9564309,2217.55,Available,Amit Sharma,2018-05-13,2005,Yes
+879,Chennai,Sector-49,Independent House,3611,5,2,1784498,609.88,Sold,Neha Patel,2021-06-18,1999,Yes
+880,Pune,Sector-33,Villa,544,5,4,15166269,3562.67,Under Construction,Amit Sharma,2021-09-19,2004,Yes
+881,Ahmedabad,Sector-6,Apartment,2247,2,2,24396671,14617.54,Under Construction,Karan Mehta,2019-09-13,2018,No
+882,Chennai,Sector-19,Independent House,3879,1,4,5902260,2557.31,Available,Karan Mehta,2023-01-07,2014,Yes
+883,Ahmedabad,Sector-7,Apartment,1518,3,5,20522036,19287.63,Sold,Amit Sharma,2019-09-17,2009,No
+884,Delhi,Sector-5,Independent House,3326,3,1,11418964,12252.11,Available,Suresh Iyer,2019-11-27,2003,No
+885,Delhi,Sector-8,Commercial,4349,1,3,16332581,6053.59,Sold,Suresh Iyer,2020-11-14,2022,Yes
+886,Chennai,Sector-24,Apartment,3734,5,4,13805492,5515.58,Under Construction,Amit Sharma,2022-12-11,2014,Yes
+887,Mumbai,Sector-10,Apartment,2731,4,2,24979555,6900.43,Available,Rohit Verma,2020-09-29,2007,No
+888,Ahmedabad,Sector-30,Commercial,4158,1,1,13208415,7233.52,Under Construction,Amit Sharma,2019-01-18,2024,No
+889,Kolkata,Sector-22,Apartment,2949,3,5,8193136,1890.87,Available,Suresh Iyer,2022-11-10,1998,No
+890,Delhi,Sector-31,Villa,2098,3,5,2784542,4594.95,Under Construction,Suresh Iyer,2023-02-05,1996,No
+891,Bangalore,Sector-4,Villa,537,6,4,17384991,6791.01,Sold,Rohit Verma,2022-10-28,1997,Yes
+892,Kolkata,Sector-6,Independent House,4048,4,5,10690737,5083.56,Under Construction,Neha Patel,2018-10-11,2000,Yes
+893,Chennai,Sector-49,Independent House,1697,2,3,15879224,4197.52,Sold,Suresh Iyer,2019-01-14,2012,Yes
+894,Kolkata,Sector-1,Commercial,1976,1,5,13401501,8736.31,Sold,Neha Patel,2022-11-25,1995,Yes
+895,Ahmedabad,Sector-21,Apartment,3679,3,5,6448828,16970.6,Sold,Rohit Verma,2023-02-22,2015,No
+896,Mumbai,Sector-14,Villa,3792,6,5,4769747,2789.33,Under Construction,Suresh Iyer,2024-06-27,2001,No
+897,Mumbai,Sector-24,Independent House,482,3,3,7914231,1773.3,Available,Suresh Iyer,2020-05-09,2015,No
+898,Chennai,Sector-23,Commercial,3838,5,3,15270296,11948.59,Available,Suresh Iyer,2022-08-23,2008,No
+899,Delhi,Sector-35,Studio,3475,3,4,20047332,7508.36,Under Construction,Karan Mehta,2019-12-26,2024,Yes
+900,Pune,Sector-42,Apartment,3719,1,4,4983354,1035.61,Available,Suresh Iyer,2018-12-25,2011,Yes
+901,Bangalore,Sector-15,Studio,4868,4,1,15614365,7999.16,Sold,Amit Sharma,2021-04-02,2006,No
+902,Kolkata,Sector-1,Independent House,2184,5,3,23137891,9102.24,Under Construction,Neha Patel,2022-08-19,2004,No
+903,Kolkata,Sector-3,Apartment,565,2,3,1639504,356.34,Under Construction,Karan Mehta,2020-09-16,2005,No
+904,Kolkata,Sector-16,Commercial,3556,2,5,20699424,5794.91,Available,Karan Mehta,2019-11-30,2008,Yes
+905,Kolkata,Sector-21,Commercial,1647,4,2,7328984,6290.97,Under Construction,Rohit Verma,2022-05-19,2011,Yes
+906,Hyderabad,Sector-36,Villa,2991,2,1,14653745,13154.17,Available,Suresh Iyer,2024-06-21,1995,Yes
+907,Pune,Sector-37,Studio,557,6,2,22239982,5469.74,Under Construction,Neha Patel,2018-04-24,2000,Yes
+908,Bangalore,Sector-35,Villa,3447,3,1,11463066,4405.48,Available,Rohit Verma,2020-06-27,2015,Yes
+909,Pune,Sector-30,Commercial,1355,1,2,4970173,1866.38,Sold,Rohit Verma,2024-07-01,1997,Yes
+910,Bangalore,Sector-26,Apartment,4372,1,4,13626481,14313.53,Sold,Amit Sharma,2023-07-18,2001,No
+911,Ahmedabad,Sector-11,Villa,2797,1,2,12022164,2405.88,Under Construction,Karan Mehta,2022-03-18,2022,Yes
+912,Chennai,Sector-31,Commercial,4826,1,2,13002809,2812.03,Under Construction,Neha Patel,2019-04-26,2024,Yes
+913,Mumbai,Sector-35,Apartment,4593,5,2,21837702,10295.95,Sold,Amit Sharma,2020-02-29,2023,Yes
+914,Delhi,Sector-15,Apartment,1386,3,3,12490409,2908.13,Available,Amit Sharma,2018-05-01,2006,No
+915,Kolkata,Sector-33,Studio,1931,3,2,18136344,9201.6,Under Construction,Neha Patel,2023-03-29,2007,Yes
+916,Hyderabad,Sector-11,Villa,4346,4,4,21215875,5552.44,Under Construction,Neha Patel,2024-07-18,2021,No
+917,Kolkata,Sector-28,Villa,4996,3,3,21877460,24974.27,Sold,Rohit Verma,2019-03-17,2023,Yes
+918,Kolkata,Sector-19,Commercial,4695,3,4,9991407,16792.28,Available,Rohit Verma,2023-09-26,2020,No
+919,Chennai,Sector-16,Apartment,2112,6,3,7738268,2277.97,Available,Neha Patel,2022-10-25,1998,Yes
+920,Mumbai,Sector-46,Independent House,2101,4,5,24595261,8242.38,Available,Karan Mehta,2021-07-28,1997,No
+921,Bangalore,Sector-34,Villa,1193,5,3,21693121,22550.02,Under Construction,Suresh Iyer,2021-03-07,2016,No
+922,Bangalore,Sector-13,Apartment,4396,4,1,12241492,4711.89,Sold,Amit Sharma,2021-07-25,1998,No
+923,Chennai,Sector-38,Studio,2286,5,1,21680664,8074.74,Available,Karan Mehta,2019-12-02,1995,No
+924,Kolkata,Sector-3,Commercial,4671,1,3,5897578,12210.31,Available,Suresh Iyer,2021-03-10,1998,No
+925,Chennai,Sector-49,Independent House,3629,1,5,10716514,3676.33,Sold,Karan Mehta,2021-05-17,1996,No
+926,Ahmedabad,Sector-32,Apartment,3413,5,1,24869216,42222.78,Available,Amit Sharma,2021-05-07,2021,Yes
+927,Chennai,Sector-45,Studio,2204,2,1,5027768,2625.47,Under Construction,Neha Patel,2019-07-23,2021,Yes
+928,Mumbai,Sector-8,Apartment,2842,1,3,10213672,3352.04,Under Construction,Karan Mehta,2018-08-04,2020,No
+929,Delhi,Sector-9,Commercial,4124,1,2,24943301,8412.58,Available,Karan Mehta,2021-01-10,2023,No
+930,Pune,Sector-34,Commercial,2320,5,4,23922254,5481.73,Sold,Neha Patel,2023-01-05,2019,No
+931,Hyderabad,Sector-50,Independent House,1028,3,5,4580275,1961.57,Under Construction,Rohit Verma,2020-07-14,2017,Yes
+932,Mumbai,Sector-14,Apartment,2120,4,4,18096215,9579.79,Sold,Amit Sharma,2018-11-04,2005,Yes
+933,Chennai,Sector-49,Independent House,4069,6,2,19204816,4284.88,Available,Rohit Verma,2024-08-15,2002,No
+934,Bangalore,Sector-50,Studio,1889,1,3,16681095,4372.5,Available,Neha Patel,2022-04-29,2022,Yes
+935,Pune,Sector-48,Apartment,2320,1,4,16967053,9015.44,Sold,Amit Sharma,2019-08-27,2010,No
+936,Pune,Sector-36,Apartment,3253,4,2,10411343,6576.97,Sold,Karan Mehta,2021-12-12,2008,No
+937,Hyderabad,Sector-24,Apartment,752,6,4,16308933,4279.44,Available,Neha Patel,2018-08-06,2001,No
+938,Hyderabad,Sector-34,Commercial,4393,5,4,21432982,17229.09,Under Construction,Amit Sharma,2019-12-25,2015,Yes
+939,Pune,Sector-4,Apartment,2530,2,1,8867874,1883.18,Available,Neha Patel,2019-03-31,2002,No
+940,Pune,Sector-15,Independent House,4406,2,2,14683047,7279.65,Sold,Neha Patel,2022-05-25,2017,No
+941,Delhi,Sector-33,Commercial,4255,6,3,4662255,2023.55,Available,Neha Patel,2018-01-13,2016,Yes
+942,Chennai,Sector-30,Villa,454,6,4,7786235,2019.78,Sold,Amit Sharma,2019-11-14,2000,No
+943,Mumbai,Sector-39,Independent House,4231,5,1,7228584,1661.74,Available,Suresh Iyer,2018-11-12,1998,Yes
+944,Hyderabad,Sector-15,Commercial,4471,2,2,20534312,18350.59,Available,Neha Patel,2018-03-13,2020,No
+945,Chennai,Sector-35,Independent House,4335,3,3,17963879,4372.9,Available,Neha Patel,2023-01-28,2004,No
+946,Ahmedabad,Sector-8,Independent House,4604,6,1,23778029,15232.56,Sold,Rohit Verma,2023-10-23,2016,Yes
+947,Mumbai,Sector-16,Commercial,3878,3,2,18204477,16840.4,Available,Suresh Iyer,2022-01-03,2015,Yes
+948,Ahmedabad,Sector-34,Villa,2523,6,3,22534995,7357.16,Sold,Karan Mehta,2021-01-26,2008,No
+949,Mumbai,Sector-38,Commercial,3162,5,1,7894557,2024.25,Sold,Karan Mehta,2021-06-20,2020,No
+950,Mumbai,Sector-32,Villa,4170,6,2,5197382,1121.33,Sold,Karan Mehta,2021-03-27,2012,Yes
+951,Hyderabad,Sector-5,Independent House,477,4,1,17835129,8373.3,Sold,Karan Mehta,2021-05-28,1998,Yes
+952,Mumbai,Sector-28,Independent House,355,1,3,11761666,7957.83,Sold,Neha Patel,2023-06-24,2020,Yes
+953,Delhi,Sector-47,Villa,3889,5,1,10582141,3873.4,Available,Amit Sharma,2018-12-19,2010,No
+954,Kolkata,Sector-28,Studio,1153,3,3,24266691,8382.28,Available,Karan Mehta,2020-10-15,2008,No
+955,Bangalore,Sector-17,Villa,3760,5,2,6169983,2191.05,Sold,Amit Sharma,2024-06-26,2004,No
+956,Kolkata,Sector-28,Apartment,1485,5,4,7652949,2624.47,Under Construction,Neha Patel,2024-02-14,2009,No
+957,Kolkata,Sector-27,Studio,576,5,1,17154906,4516.83,Available,Rohit Verma,2022-10-18,2014,No
+958,Chennai,Sector-9,Commercial,4800,5,3,20972389,26614.71,Sold,Rohit Verma,2020-09-20,2007,Yes
+959,Ahmedabad,Sector-4,Apartment,798,3,1,18881473,6128.36,Under Construction,Amit Sharma,2023-03-11,2021,No
+960,Chennai,Sector-4,Apartment,4534,6,1,17655381,8701.52,Under Construction,Rohit Verma,2024-05-05,2012,No
+961,Delhi,Sector-20,Independent House,402,4,5,9000877,4513.98,Available,Amit Sharma,2019-07-13,1995,Yes
+962,Pune,Sector-16,Villa,1198,4,1,5561241,1237.76,Sold,Suresh Iyer,2024-10-09,1996,Yes
+963,Ahmedabad,Sector-12,Villa,4828,3,5,15074691,3819.28,Under Construction,Karan Mehta,2021-05-13,1998,No
+964,Mumbai,Sector-12,Villa,2321,2,5,22847234,4732.24,Available,Suresh Iyer,2019-08-23,2010,No
+965,Pune,Sector-38,Studio,3359,6,3,23898775,6724.47,Sold,Amit Sharma,2021-03-31,2009,No
+966,Mumbai,Sector-19,Studio,1334,5,4,6471643,14708.28,Under Construction,Neha Patel,2022-10-07,1996,No
+967,Delhi,Sector-30,Studio,2618,1,2,13402658,4086.18,Under Construction,Karan Mehta,2018-06-24,2001,No
+968,Pune,Sector-12,Villa,3232,6,5,14607177,4668.32,Sold,Rohit Verma,2023-11-21,2003,No
+969,Ahmedabad,Sector-25,Studio,1827,5,5,3788751,814.08,Sold,Rohit Verma,2022-06-02,2017,No
+970,Chennai,Sector-38,Commercial,3657,1,1,20985888,35509.12,Under Construction,Rohit Verma,2024-08-08,2002,Yes
+971,Ahmedabad,Sector-21,Villa,2288,1,2,18258220,5222.6,Sold,Amit Sharma,2019-03-12,1996,No
+972,Pune,Sector-29,Independent House,591,2,3,2755548,2238.46,Under Construction,Suresh Iyer,2019-04-14,2007,Yes
+973,Bangalore,Sector-13,Independent House,4373,4,3,20171975,9181.6,Available,Rohit Verma,2024-06-08,2008,Yes
+974,Mumbai,Sector-41,Apartment,2017,1,2,21032301,53653.83,Sold,Suresh Iyer,2018-12-19,2013,Yes
+975,Ahmedabad,Sector-13,Villa,4230,5,3,7717782,2360.18,Under Construction,Karan Mehta,2021-10-27,2022,Yes
+976,Kolkata,Sector-41,Studio,930,5,1,16226304,11665.21,Under Construction,Neha Patel,2018-10-03,1998,Yes
+977,Mumbai,Sector-39,Commercial,3060,1,2,9236763,3390.88,Sold,Suresh Iyer,2023-08-05,2017,No
+978,Hyderabad,Sector-5,Commercial,2327,5,5,6797003,1528.79,Sold,Suresh Iyer,2018-10-06,2014,Yes
+979,Pune,Sector-38,Studio,2504,6,1,24904817,40561.59,Sold,Suresh Iyer,2024-02-15,2003,Yes
+980,Delhi,Sector-14,Commercial,3050,6,1,3492863,1531.96,Sold,Amit Sharma,2021-10-02,2020,Yes
+981,Kolkata,Sector-39,Commercial,1010,5,4,3874415,2747.81,Sold,Amit Sharma,2021-11-17,1998,Yes
+982,Bangalore,Sector-42,Independent House,3884,4,3,18532372,8366.76,Available,Amit Sharma,2023-07-28,1995,Yes
+983,Kolkata,Sector-44,Apartment,4876,4,1,21905755,6221.46,Sold,Rohit Verma,2023-12-29,2008,No
+984,Pune,Sector-29,Apartment,3362,3,2,6122808,1937.6,Sold,Amit Sharma,2024-02-29,2002,Yes
+985,Mumbai,Sector-15,Studio,4742,5,1,21250725,45022.72,Under Construction,Rohit Verma,2019-01-12,2021,Yes
+986,Delhi,Sector-29,Villa,2665,1,3,3401012,1058.19,Under Construction,Rohit Verma,2018-11-10,2004,Yes
+987,Ahmedabad,Sector-43,Apartment,979,1,3,14848578,3091.52,Available,Suresh Iyer,2024-10-18,2017,No
+988,Hyderabad,Sector-24,Commercial,2747,6,2,16382794,3511.85,Sold,Neha Patel,2020-06-21,2017,Yes
+989,Kolkata,Sector-46,Commercial,4333,3,1,13131155,6510.24,Available,Karan Mehta,2018-08-10,2002,No
+990,Pune,Sector-24,Villa,643,2,4,8572255,2107.76,Available,Amit Sharma,2024-03-14,2010,Yes
+991,Kolkata,Sector-20,Apartment,839,3,5,10827035,3097.86,Sold,Amit Sharma,2021-01-12,2022,No
+992,Mumbai,Sector-15,Villa,3457,2,4,16398830,3480.23,Available,Neha Patel,2022-04-25,1996,No
+993,Chennai,Sector-17,Commercial,2123,1,3,21925901,5614.83,Sold,Amit Sharma,2018-04-17,2020,Yes
+994,Hyderabad,Sector-35,Studio,3822,5,5,14522829,3157.14,Sold,Rohit Verma,2024-03-16,2007,No
+995,Mumbai,Sector-18,Independent House,1050,2,5,5924913,2136.64,Sold,Karan Mehta,2020-09-02,2007,Yes
+996,Hyderabad,Sector-43,Independent House,451,1,3,13636465,4577.53,Sold,Rohit Verma,2021-01-28,2009,No
+997,Mumbai,Sector-30,Apartment,3288,4,5,16260906,7619.92,Sold,Amit Sharma,2018-03-12,2013,Yes
+998,Chennai,Sector-5,Studio,1822,3,3,21979226,8876.91,Sold,Rohit Verma,2021-02-06,2002,Yes
+999,Mumbai,Sector-15,Apartment,665,2,5,22234937,5619.14,Under Construction,Neha Patel,2019-08-25,1996,Yes
+1000,Hyderabad,Sector-2,Independent House,4777,6,1,10192434,4486.11,Sold,Amit Sharma,2018-09-07,1997,No
